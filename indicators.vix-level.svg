@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" style="--kan-bg: #0a0e1a; --kan-bg-card: #0c1220; --kan-bg-elev: #162033; --kan-text: #e6eaf2; --kan-text-dim: #9aa5b8; --kan-text-faint: #6b7689; --kan-border: #1e293b; --kan-border-soft: #162033; --kan-accent: #38bdf8; --kan-accent-hover: #7dd3fc; --kan-badge-bg: rgba(56, 189, 248, 0.12); --kan-badge-fg: #7dd3fc; --kan-font-display: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'URW Palladio L', serif; --kan-font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; --kan-font-mono: ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, Menlo, monospace; --kan-radius: 6px; --kan-radius-sm: 3px; --kan-spacing-unit: 16px; --kan-line-height-body: 1.65; --kan-line-height-heading: 1.2;">
+<style>
+.tier-chip,.tier-icon,.tier-card{display:none}
+.tier-full{display:block}
+@media (max-width:400px){.tier-full{display:none}.tier-card{display:block}}
+@media (max-width:160px){.tier-card{display:none}.tier-icon{display:block}}
+@media (max-width:60px){.tier-icon{display:none}.tier-chip{display:block}}
+</style>
+<g class="tier-chip"><rect x="0" y="0" width="400" height="400" rx="80" fill="var(--kan-accent)"/>
+<text x="200" y="278" text-anchor="middle" font-size="260" font-weight="700" fill="var(--kan-bg-card)" font-family="var(--kan-font-display)">V</text></g>
+<g class="tier-icon"><rect x="0" y="0" width="400" height="400" rx="48" fill="var(--kan-accent)"/>
+<text x="200" y="245" text-anchor="middle" font-size="240" font-weight="700" fill="var(--kan-bg-card)" font-family="var(--kan-font-display)">V</text></g>
+<g class="tier-card"><rect x="0" y="0" width="400" height="400" rx="14" fill="var(--kan-bg-card)" stroke="var(--kan-border)" stroke-width="2"/>
+<rect x="0" y="0" width="400" height="80" rx="14" fill="var(--kan-accent)"/>
+<rect x="0" y="60" width="400" height="20" fill="var(--kan-accent)"/>
+<text x="40" y="55" font-size="48" font-weight="700" fill="var(--kan-bg-card)" font-family="var(--kan-font-display)">V</text>
+<text x="40" y="160" font-size="22" font-weight="600" fill="var(--kan-text)" font-family="var(--kan-font-display)">VIX level</text></g>
+<g class="tier-full"><rect x="0" y="0" width="400" height="400" rx="14" fill="var(--kan-bg-card)" stroke="var(--kan-border)" stroke-width="2"/>
+<rect x="0" y="0" width="400" height="80" rx="14" fill="var(--kan-accent)"/>
+<rect x="0" y="60" width="400" height="20" fill="var(--kan-accent)"/>
+<text x="40" y="55" font-size="48" font-weight="700" fill="var(--kan-bg-card)" font-family="var(--kan-font-display)">V</text>
+<text x="40" y="140" font-size="22" font-weight="600" fill="var(--kan-text)" font-family="var(--kan-font-display)">VIX level</text>
+<text x="40" y="370" font-size="14" fill="var(--kan-text-dim)" font-family="var(--kan-font-mono)">worldview.genval.ai/indicators@2.0.0/vix-level</text></g>
+</svg>

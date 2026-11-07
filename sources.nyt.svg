@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" style="--kan-bg: #0a0e1a; --kan-bg-card: #0c1220; --kan-bg-elev: #162033; --kan-text: #e6eaf2; --kan-text-dim: #9aa5b8; --kan-text-faint: #6b7689; --kan-border: #1e293b; --kan-border-soft: #162033; --kan-accent: #38bdf8; --kan-accent-hover: #7dd3fc; --kan-badge-bg: rgba(56, 189, 248, 0.12); --kan-badge-fg: #7dd3fc; --kan-font-display: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'URW Palladio L', serif; --kan-font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; --kan-font-mono: ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, Menlo, monospace; --kan-radius: 6px; --kan-radius-sm: 3px; --kan-spacing-unit: 16px; --kan-line-height-body: 1.65; --kan-line-height-heading: 1.2;">
+<style>
+.tier-chip,.tier-icon,.tier-card{display:none}
+.tier-full{display:block}
+@media (max-width:400px){.tier-full{display:none}.tier-card{display:block}}
+@media (max-width:160px){.tier-card{display:none}.tier-icon{display:block}}
+@media (max-width:60px){.tier-icon{display:none}.tier-chip{display:block}}
+</style>
+<g class="tier-chip"><rect x="0" y="0" width="400" height="400" rx="88" fill="var(--kan-bg-elev)" stroke="var(--kan-border)" stroke-width="8"/>
+<path d="M 92 268 A 108 108 0 0 1 308 268" pathLength="1" fill="none" stroke="var(--kan-border)" stroke-width="30" stroke-linecap="round"/>
+<path d="M 92 268 A 108 108 0 0 1 308 268" pathLength="1" fill="none" stroke="var(--kan-accent)" stroke-width="30" stroke-linecap="round" stroke-dasharray="0.86 1"/><text x="200" y="262" text-anchor="middle" font-size="100" font-weight="700" fill="var(--kan-text)" font-family="var(--kan-font-mono)">0.86</text></g>
+<g class="tier-icon"><rect x="0" y="0" width="400" height="400" rx="48" fill="var(--kan-bg-elev)" stroke="var(--kan-border)" stroke-width="4"/>
+<path d="M 96 232 A 104 104 0 0 1 304 232" pathLength="1" fill="none" stroke="var(--kan-border)" stroke-width="26" stroke-linecap="round"/>
+<path d="M 96 232 A 104 104 0 0 1 304 232" pathLength="1" fill="none" stroke="var(--kan-accent)" stroke-width="26" stroke-linecap="round" stroke-dasharray="0.86 1"/><text x="200" y="226" text-anchor="middle" font-size="80" font-weight="700" fill="var(--kan-text)" font-family="var(--kan-font-mono)">0.86</text>
+<text x="200" y="288" text-anchor="middle" font-size="26" fill="var(--kan-text-dim)" font-family="var(--kan-font-mono)">TRUST</text>
+<text x="200" y="346" text-anchor="middle" font-size="34" font-weight="600" fill="var(--kan-text)" font-family="var(--kan-font-display)">The New York Times</text></g>
+<g class="tier-card"><rect x="0" y="0" width="400" height="400" rx="14" fill="var(--kan-bg-card)" stroke="var(--kan-border)" stroke-width="2"/>
+<text x="36" y="52" font-size="12" fill="var(--kan-text-dim)" font-family="var(--kan-font-mono)">SOURCE</text>
+<text x="36" y="84" font-size="30" font-weight="700" fill="var(--kan-text)" font-family="var(--kan-font-display)">The New York Times</text>
+<path d="M 110 254 A 90 90 0 0 1 290 254" pathLength="1" fill="none" stroke="var(--kan-border)" stroke-width="24" stroke-linecap="round"/>
+<path d="M 110 254 A 90 90 0 0 1 290 254" pathLength="1" fill="none" stroke="var(--kan-accent)" stroke-width="24" stroke-linecap="round" stroke-dasharray="0.86 1"/><text x="200" y="248" text-anchor="middle" font-size="66" font-weight="700" fill="var(--kan-text)" font-family="var(--kan-font-mono)">0.86</text>
+<text x="200" y="300" text-anchor="middle" font-size="13" fill="var(--kan-text-dim)" font-family="var(--kan-font-mono)">TRUST ESTIMATE μ</text></g>
+<g class="tier-full"><rect x="0" y="0" width="400" height="400" rx="14" fill="var(--kan-bg-card)" stroke="var(--kan-border)" stroke-width="2"/>
+<text x="24" y="44" font-size="11" fill="var(--kan-text-dim)" font-family="var(--kan-font-mono)">SOURCE</text>
+<text x="24" y="76" font-size="28" font-weight="700" fill="var(--kan-text)" font-family="var(--kan-font-display)">The New York Times</text>
+<path d="M 120 246 A 80 80 0 0 1 280 246" pathLength="1" fill="none" stroke="var(--kan-border)" stroke-width="22" stroke-linecap="round"/>
+<path d="M 120 246 A 80 80 0 0 1 280 246" pathLength="1" fill="none" stroke="var(--kan-accent)" stroke-width="22" stroke-linecap="round" stroke-dasharray="0.86 1"/><text x="200" y="242" text-anchor="middle" font-size="58" font-weight="700" fill="var(--kan-text)" font-family="var(--kan-font-mono)">0.86</text>
+<text x="200" y="288" text-anchor="middle" font-size="12" fill="var(--kan-text-dim)" font-family="var(--kan-font-mono)">TRUST ESTIMATE μ</text>
+<text x="24" y="338" font-size="11" fill="var(--kan-text-dim)" font-family="var(--kan-font-mono)">TYPE</text>
+<text x="24" y="362" font-size="15" font-weight="600" fill="var(--kan-text)">MajorNewspaperSource</text></g>
+</svg>

@@ -1,0 +1,159 @@
+# finance
+
+- [10-Year Breakeven Inflation](finance.ind-10y-breakeven-inflation) — Market-implied 10-year inflation expectation, computed from nominal vs TIPS yields.
+- [10-Year US Treasury Yield](finance.ind-10y-treasury-yield) — Constant-maturity 10-year US Treasury note yield. Closing value at market close.
+- [12-Month](finance.horizon-12-month) — 12-month forecast horizon from the date of issuance.
+- [2-Year US Treasury Yield](finance.ind-2y-treasury-yield) — 2-year constant-maturity yield. Closing value.
+- [3-Month](finance.horizon-3-month) — 3-month forecast horizon.
+- [30-Year US Treasury Yield](finance.ind-30y-treasury-yield) — Constant-maturity 30-year US Treasury bond yield. Closing value at market close.
+- [5-Year Breakeven Inflation](finance.ind-5y-breakeven-inflation) — Market-implied 5-year inflation expectation, computed from nominal vs TIPS yields.
+- [6-Month](finance.horizon-6-month) — 6-month forecast horizon.
+- [About Security](finance.aboutSecurity) — The Security this evidence is about. Used by MarketDataEvidence (observed price/return/volume), CorporateEvidence (the issuer being reported on),…
+- [Abstain Count](finance.abstainCount) — Number of abstentions or absences.
+- [After-Hours Percent Move](finance.after-hours-percent-move) — Percent change in extended/after-hours trading relative to the regular- session close. Decimal fraction.
+- [Aggregate Demand (Dollars)](finance.aggregate-demand-dollars) — Total dollar demand for an asset class over a period (e.g. World Gold Council quarterly demand value). Use unit notes in prose if non-USD.
+- [Analyst Evidence](finance.~AnalystEvidence) — A sell-side analyst rating, price target, or forecast. Distinct from AnalystEvidence-on-other-side: the forecast itself is the evidence; the eventual market…
+- [Analyst Institution](finance.analystInstitution) — The institution publishing the rating or forecast. References an AnalystInstitution named instance (not a free-form string). Aggregator consensuses (Bloomberg…
+- [Analyst Institution](finance.~AnalystInstitution) — A sell-side research provider, primary-source analyst house, or industry-research firm.
+- [Asset Class](finance.assetClass) — Free-form classification of the instrument (equity, etf, index, futures, currency-pair). v1 uses a string; v2 may upgrade to a typed AssetClass enumeration…
+- [Backlog](finance.backlog) — Reported backlog (committed but undelivered orders) as of period end. Currency in evidenceStatement.
+- [Bloomberg Consensus](finance.bloomberg-consensus) — Bloomberg's aggregation of sell-side estimates.
+- [BoE Monetary Policy Committee](finance.boe-mpc) — Bank of England's Monetary Policy Committee. Sets Bank Rate and quantitative policy.
+- [BoJ Monetary Policy Board](finance.boj-monetary-board) — Bank of Japan's policymaking board. Sets the policy rate and yield curve control parameters.
+- [Brent Crude Front-Month Close](finance.ind-brent-close) — Front-month ICE Brent crude futures contract close, US dollars per barrel.
+- [Buyback](finance.buyback) — Stock repurchase program - announced authorization or executed buyback. Use observedValue for the dollar amount.
+- [Buying](finance.flow-buying) — Net buying activity over the reporting period.
+- [Central Bank](finance.centralBank) — The central bank or policy-setting committee whose action is being recorded. References a CentralBank named instance.
+- [Central Bank](finance.~CentralBank) — A monetary policy authority. Typically the named instance refers to the policy-setting body (e.g. FOMC, ECB Governing Council) rather than the broader central…
+- [Central Bank Evidence](finance.~CentralBankEvidence) — A central-bank rate decision, dot-plot, official statement, or vote breakdown. Captures the structural fact (rate held, cut, hiked; vote count) plus its…
+- [Chief Executive Officer](finance.ceo) — Generic CEO role for OfficialStatementEvidence about company executives.
+- [Chief Financial Officer](finance.cfo) — Generic CFO role.
+- [Citi Research](finance.citi-research) — Sell-side research arm of Citigroup.
+- [Close Price](finance.close-price) — Official market close, in the security's quote currency. Use this for end-of-session price readings of equities, ETFs, indices, and futures.
+- [Consensus Aggregator](finance.~ConsensusAggregator) — An aggregator of multiple analysts' or institutions' views (Bloomberg consensus, FactSet aggregation, market consensus). Distinct subclass so worldview readers…
+- [Core PCE YoY](finance.ind-core-pce-yoy) — Core Personal Consumption Expenditures price index, year-over-year percent change. Fed's preferred inflation gauge.
+- [Corporate Evidence](finance.~CorporateEvidence) — A company-specific reported number or event - earnings results, revenue, EPS, backlog, partnership announcement, executive order targeting a company, capex…
+- [Corporate Metric](finance.corporateMetric) — Categorical type of company-reported metric. References a CorporateMetric named instance.
+- [Corporate Metric](finance.~CorporateMetric) — Categorical type for a CorporateEvidence reading. Open enumeration.
+- [Correlation](finance.correlation) — Statistical correlation coefficient between two series (decimal in -1.0 to 1.0). Use prose \`evidenceStatement\` to record the two series and the lookback…
+- [Cumulative Return](finance.cumulative-return) — Cumulative total return from a stated start date through the observation date. Use prose \`evidenceStatement\` to record the start date.
+- [DoD Outlays YoY Change](finance.ind-dod-outlays-yoy-change) — Year-over-year percent change in DoD outlays. Quarterly readings from Treasury Statement.
+- [Earnings Beat Magnitude](finance.earnings-beat-magnitude) — Average percent by which actual EPS exceeded consensus across an index's reporting companies. Decimal fraction.
+- [Earnings Beat Rate](finance.earnings-beat-rate) — Percent of an index's reporting companies that beat consensus EPS. Decimal fraction (0.84 = 84%).
+- [Earnings Per Share (GAAP)](finance.eps) — GAAP diluted earnings per share for the period.
+- [Earnings Per Share (Non-GAAP)](finance.eps-non-gaap) — Non-GAAP / adjusted diluted earnings per share for the period.
+- [Earnings Quarters](finance.earnings-quarters) — Quarterly earnings reporting cycles. "1 earnings-quarter" advances to the next reporting cycle for the relevant company.
+- [ECB Governing Council](finance.ecb-governing-council) — The European Central Bank's policymaking body, composed of the six Executive Board members plus the governors of the national central banks of the euro area.
+- [EPS Growth](finance.eps-growth) — Aggregate (index) or single-company EPS growth, year-over-year. Decimal fraction.
+- [FactSet Aggregation](finance.factset-aggregation) — FactSet's aggregation of sell-side estimates and earnings stats.
+- [Fed Chair](finance.fed-chair) — Sitting Chair of the Federal Reserve System.
+- [Fed Chair (Outgoing)](finance.fed-chair-outgoing) — Sitting Chair whose term is ending and a successor has been nominated. Distinct from \`fed-chair\` because lame-duck statements carry less forward policy weight.
+- [Fed Chair Continuity Signal](finance.evt-fed-chair-continuity-signal) — A new Fed Chair delivers a public statement that markets read as continuity-signaling rather than regime-changing. Curator-judged event based on the speech…
+- [Fed Chair Nominee](finance.fed-chair-nominee) — Confirmed nominee for Fed Chair, pending Senate confirmation. Statements may carry forward policy implications.
+- [Fed Credibility Restored](finance.evt-fed-credibility-restored) — Curator-judged composite event - market-implied Fed credibility metrics improve, no further dissent escalation, no further political pressure incidents. Soft…
+- [Fed Governor](finance.fed-governor) — Member of the Federal Reserve Board of Governors.
+- [Fed Vice Chair](finance.fed-vice-chair) — Vice Chair of the Federal Reserve.
+- [Federal Open Market Committee](finance.fomc) — The US Federal Reserve System's monetary policymaking committee. Sets the federal funds rate target. Composed of seven Board of Governors plus five rotating…
+- [Fiscal Period](finance.~FiscalPeriod) — A standardized reporting period. v1 covers calendar-aligned quarters and full years; companies on non-calendar fiscal years should still map to the closest…
+- [Flow Direction](finance.flowDirection) — Direction of the flow (buying / selling / forward-buying-intent / rebalancing). References a FlowDirection named instance.
+- [Flow Direction](finance.~FlowDirection) — Direction of an institutional flow. Closed enumeration of the four typical states.
+- [Flow Institution](finance.flowInstitution) — The institution or aggregate of institutions whose flow is being recorded. References an Institution instance (CentralBank, retail aggregate, hedge-fund…
+- [Flow Magnitude Unit](finance.flowMagnitudeUnit) — Unit string for \`flowMagnitudeValue\` (tonnes, usd, units, etc.). String for v1; v2 may upgrade to typed Unit class.
+- [Flow Magnitude Value](finance.flowMagnitudeValue) — Numeric magnitude. Pairs with \`flowMagnitudeUnit\` for unit context. Replaces the "474 tonnes in Q1 2026 (+42% YoY)" magic string with a structured value; the…
+- [FOMC Dissent Count](finance.ind-fomc-dissent-count) — Number of FOMC voting members who dissented from the policy decision at a given meeting. Standardized count (0-4 typical).
+- [FOMC Meetings](finance.fomc-meetings) — Scheduled FOMC meetings. "1 fomc-meeting" advances to the next scheduled meeting in the FOMC calendar. The runtime is responsible for resolving against the…
+- [FOMC Statement Released](finance.evt-fomc-statement-released) — Scheduled FOMC policy statement is published. Used by sequenced- conditions that wait for the next FOMC meeting.
+- [FOMC Voting Member](finance.fomc-voting-member) — Voting member of the FOMC at a given meeting (governor or rotating regional president).
+- [Forecast Horizon](finance.forecastHorizon) — The forecast's time horizon. References a ForecastHorizon named instance (12-month, full-year-2026, q1-2026-print, etc.).
+- [Forecast Horizon](finance.~ForecastHorizon) — The time horizon a forecast covers. Open enumeration; add specific horizons as needed.
+- [Forecast Target](finance.forecastTarget) — The Security the forecast is about. Optional - some forecasts are macro (e.g. Brent crude target) and reference an Indicator or commodity rather than a…
+- [Forecast Value](finance.forecastValue) — The forecast's primary numeric value. For range forecasts (base $5,000 / bull $7,000), use the base case here and capture the range in \`evidenceStatement\`…
+- [Forward Buying Intent](finance.flow-forward-buying-intent) — Stated forward intent to buy (e.g. survey result of central banks planning to increase reserves). Distinct from observed flows.
+- [Full Year](finance.horizon-full-year) — Full fiscal year.
+- [Full Year 2026](finance.fy-2026) — Full calendar year 2026.
+- [Gartner Research](finance.gartner-research) — Industry-research firm covering technology and adjacent sectors.
+- [Geographic Revenue](finance.geographic-revenue) — Revenue from a geographic segment (e.g. NVIDIA China revenue). Use prose \`evidenceStatement\` for region.
+- [GLD Close](finance.ind-gld-close) — SPDR Gold Shares ETF closing price, US dollars per share.
+- [Gold Spot Price](finance.ind-gold-spot) — London PM gold spot fix, US dollars per troy ounce.
+- [Goldman Sachs Research](finance.goldman-sachs-research) — Sell-side research arm of Goldman Sachs.
+- [Gross Margin](finance.gross-margin) — Gross profit / revenue. Decimal fraction.
+- [Guidance - EPS](finance.guidance-eps) — Forward EPS guidance.
+- [Guidance - Revenue](finance.guidance-revenue) — Forward revenue guidance. Currency and period in prose.
+- [Headline CPI YoY](finance.ind-headline-cpi-yoy) — BLS Consumer Price Index, all items, year-over-year percent.
+- [Institutional Flow Evidence](finance.~InstitutionalFlowEvidence) — Large positioning data - central bank gold buying, ETF flows, hedge fund concentration, retail bar-and-coin demand. Distinct from MarketDataEvidence in that it…
+- [Intraday High](finance.intraday-high) — Highest trade price during the regular session.
+- [Intraday Low](finance.intraday-low) — Lowest trade price during the regular session.
+- [JPMorgan Research](finance.jpmorgan-research) — Sell-side research arm of JPMorgan Chase.
+- [Market Consensus](finance.market-consensus) — Generic placeholder for "the prevailing market view" when the source is not a specific named aggregator. Use sparingly - typed aggregators are preferred when…
+- [Market Data Evidence](finance.~MarketDataEvidence) — A price, return, volume, volatility, correlation, valuation, or aggregate- flow reading. The most common Evidence subclass in financial worldviews. Pairs…
+- [Market Event](finance.~MarketEvent) — Subclass of wv.Event for finance-domain event categories. Named instances below are categories of market-relevant events; the runtime event log records…
+- [Market Metric](finance.marketMetric) — Categorical type of market reading. References a MarketMetric named instance. Replaces the prior magic-string-valued metric field; the typed instance enables…
+- [Market Metric](finance.~MarketMetric) — Categorical type for a MarketDataEvidence reading. Open enumeration - add new instances when a genuinely new metric type is needed; resist adding…
+- [Meeting Date](finance.meetingDate) — Date of the policy meeting.
+- [Military Operations Pause](finance.military-operations-pause) — A pause or suspension of an ongoing military operation, typically announced in connection with diplomatic progress.
+- [Morgan Stanley Research](finance.morgan-stanley-research) — Sell-side research arm of Morgan Stanley.
+- [Nay Count](finance.nayCount) — Number of dissenting votes.
+- [Net Income](finance.net-income) — GAAP net income for the period.
+- [Net Profit Margin](finance.net-profit-margin) — Net income / revenue. Decimal fraction. For index aggregates, the blended margin across reporting companies.
+- [Nomination Advancement](finance.nomination-advancement) — A Senate committee vote to advance a presidential nomination to the full Senate. Distinct from \`appointment\` (the original nomination) and from full-Senate…
+- [Nomination Vote Scheduling](finance.nomination-vote-scheduling) — A formal scheduling of the full-Senate confirmation vote.
+- [Observed Value](finance.observedValue) — The numeric reading. Units are implied by the marketMetric (e.g. \`close-price\` is in the security's quote currency; \`ytd-return\` is a decimal fraction). For…
+- [One-Time Charge](finance.charge) — A one-time charge taken in the period (writedown, impairment, restructuring expense, inventory writedown).
+- [OPEC Supply Shock](finance.evt-opec-supply-shock) — Material OPEC+ supply increase or decrease that materially shifts the front-month oil price (typical threshold - 1+ million bpd of capacity change, but the…
+- [Operating Margin](finance.operating-margin) — Operating income / revenue. Decimal fraction.
+- [Partnership Announcement](finance.partnership-announcement) — A material partnership, supply agreement, or distribution deal. The metric is categorical rather than numeric; observedValue may be omitted or set to a nominal…
+- [Procedural Hold Lift](finance.procedural-hold-lift) — A senator's lifting of a procedural hold on a nomination or bill.
+- [Procurement Expansion](finance.procurement-expansion) — A government procurement order increase for materiel - munitions, platforms, services. Distinct from \`budget\` (which is the appropriation) because…
+- [Production Capacity](finance.production-capacity) — Stated production capacity (e.g. units per year, megawatts, tonnes). Use prose for units.
+- [Q1 2025](finance.q1-2025) — First calendar quarter of 2025.
+- [Q1 2026](finance.q1-2026) — First calendar quarter of 2026 (January-March).
+- [Q1 Earnings Print](finance.horizon-q1-print) — Q1 quarterly earnings announcement.
+- [Q2 2026](finance.q2-2026) — Second calendar quarter of 2026 (April-June).
+- [Q2 Earnings Print](finance.horizon-q2-print) — Q2 quarterly earnings announcement.
+- [Q3 2026](finance.q3-2026) — Third calendar quarter of 2026 (July-September).
+- [Q4 2025](finance.q4-2025) — Fourth calendar quarter of 2025.
+- [Q4 2026](finance.q4-2026) — Fourth calendar quarter of 2026 (October-December).
+- [Quarterly Average Price](finance.quarterly-average-price) — Average price across a fiscal or calendar quarter (e.g. LBMA quarterly PM gold fix average). Pair with \`reportingPeriod\` semantics if added in v2.
+- [Rate Path Expectations](finance.rate-path-expectations) — Market-implied count of rate moves expected within a stated horizon. Integer (positive = cuts, negative = hikes). Use prose to record the horizon and…
+- [Rebalancing](finance.flow-rebalancing) — Two-sided rebalancing (buying and selling) without a clear net direction, often during sector rotations.
+- [Reporting Period](finance.reportingPeriod) — The fiscal period the metric covers. References a FiscalPeriod instance (Q1, Q2, full-year, etc.). For non-fiscal-aligned readings (production-capacity ramp…
+- [Revenue](finance.revenue) — Total reported revenue for the period. Currency in evidenceStatement.
+- [Revenue-Share Export License](finance.revenue-share-export-license) — A novel licensing arrangement where the US government issues export licenses for restricted technology in exchange for a revenue share on the affected sales.…
+- [S&P 500 Index Close](finance.ind-spx-close) — S&P 500 index level at the closing print.
+- [Sector Relative Return](finance.sector-relative-return) — Return of a sector ETF relative to a benchmark (e.g. XLE vs S&P 500 YTD). Decimal fraction.
+- [Security](finance.~Security) — A tradable financial instrument - common stock, ETF, index, futures contract, currency pair. Used by finance Evidence subclasses' \`aboutSecurity\` and…
+- [Segment Revenue](finance.segment-revenue) — Revenue from a single reporting segment (e.g. AMD Data Center). Use prose \`evidenceStatement\` to record which segment.
+- [Selling](finance.flow-selling) — Net selling activity over the reporting period.
+- [Session Percent Move](finance.session-percent-move) — Close-vs-prior-close percent change. The standard "today's move". Decimal fraction (0.05 = +5%).
+- [SPY Close](finance.ind-spy-close) — SPY ETF closing price, US dollars per share.
+- [Strait of Hormuz Closed](finance.evt-strait-of-hormuz-closed) — Strait of Hormuz closes to commercial shipping (formal or de facto).
+- [Strait of Hormuz Reopened](finance.evt-strait-of-hormuz-reopened) — Strait of Hormuz reopens to commercial shipping after a closure event. Pair with \`durability: durable\` in event-condition to require the reopening to be…
+- [Ticker](finance.ticker) — Canonical exchange ticker (uppercase). The instance NAME is kebab-case lowercase (\`spy\`, \`lmt\`); the \`ticker\` property carries the market-canonical form…
+- [Treasury Secretary](finance.treasury-secretary) — US Secretary of the Treasury.
+- [UBS Research](finance.ubs-research) — Sell-side research arm of UBS.
+- [US Congress](finance.us-congress) — The US legislative body. Issues budget appropriations, tax laws, and binding directives to executive agencies.
+- [US Department of Defense](finance.us-department-of-defense) — DoD. Procurement decisions, budget executions, and policy actions regarding the US military.
+- [US Department of Justice](finance.us-department-of-justice) — DOJ. Investigations, indictments, settlements, and enforcement actions.
+- [US Department of the Treasury](finance.us-treasury) — The US Treasury - issues treasuries, manages public debt, runs OFAC sanctions programs.
+- [US Federal Reserve System](finance.us-federal-reserve) — The central banking system of the United States as an institutional body, distinct from FOMC (the policy-setting committee). Cited as \`issuingBody\` for…
+- [US Fiscal Deficit Trailing 12 Months](finance.ind-us-fiscal-deficit-trailing-12m) — US federal government deficit, trailing 12-month sum, US dollars.
+- [US Office of Management and Budget](finance.us-omb) — Executive Office of the President's budget-and-management body. Sources of fiscal projections (e.g. annual interest-bill estimates).
+- [US Representative](finance.us-representative) — Member of the US House of Representatives.
+- [US Senator](finance.us-senator) — Member of the US Senate.
+- [US Unemployment Rate](finance.ind-unemployment-rate) — BLS U-3 unemployment rate, monthly release.
+- [US White House](finance.us-white-house) — The Executive Office of the President as an institutional body. Cited as \`issuingBody\` for executive orders, appointments, and presidential directives. The…
+- [US-China Export Controls Extended](finance.evt-us-china-export-controls-extended) — The US announces or implements an extension of export controls on semiconductors or other strategic technologies to China.
+- [US-Iran Peace Agreement Implemented](finance.evt-us-iran-peace-agreement-implemented) — A formal, durable US-Iran peace agreement takes effect. Distinct from a ceasefire (which can be transient) or a memorandum of understanding (which may not be…
+- [Valuation Ratio](finance.valuation-ratio) — A multiple (P/E, P/B, EV/EBITDA, etc.). Use prose \`evidenceStatement\` to record which ratio.
+- [VIX Close](finance.ind-vix-close) — CBOE Volatility Index closing value.
+- [Volatility Level](finance.volatility-level) — Implied or realized volatility level (e.g. VIX, MOVE). Decimal points rather than percent (16.88, not 0.1688).
+- [Vote Count](finance.voteCount) — The structured vote breakdown. Replaces the "8-4" magic-string pattern with separate yea/nay/abstain integers so dissent counts are machine-comparable across…
+- [Vote Count](finance.~VoteCount) — Structured vote breakdown. Replaces the "8-4" magic-string pattern - yea/nay/abstain are individually queryable for cross-meeting dissent analysis.
+- [WTI Crude Front-Month Close](finance.ind-wti-close) — Front-month NYMEX WTI crude futures contract close, US dollars per barrel.
+- [Yea Count](finance.yeaCount) — Number of votes in favor.
+- [Year-over-Year Return](finance.yoy-return) — Total return over the trailing 12 months. Decimal fraction.
+- [Year-to-Date Return](finance.ytd-return) — Total return year-to-date. Decimal fraction.
+
+---
+
+*Generated from worldview.genval.ai/finance@3.0.0. Edit the package, not this page.*

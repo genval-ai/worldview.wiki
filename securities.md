@@ -1,0 +1,65 @@
+# securities
+
+- [2x Long VIX Futures ETF](securities.uvix)
+- [Advanced Micro Devices](securities.amd)
+- [Alphabet](securities.googl)
+- [Asset Class](securities.~AssetClass) — Closed taxonomy of broad instrument classifications. Industry term retained as-is. Drives strategy applicability filters and execution routing in downstream…
+- [Bond](securities.bond) — Fixed-income debt instrument.
+- [Broad Market](securities.broad-market) — Diversified market exposure (SPY, VTI, SPX). Equity beta without sector tilt.
+- [Broadcom](securities.avgo)
+- [CBOE Volatility Index](securities.vix)
+- [Chevron](securities.cvx)
+- [Cisco Systems](securities.csco)
+- [Commodity](securities.commodity) — Physical commodity exposure.
+- [Defense](securities.defense) — Aerospace and defense industry.
+- [Dell Technologies](securities.dell)
+- [Energy](securities.energy) — Oil, gas, refining, pipelines, integrated majors, energy services.
+- [Energy Select Sector SPDR Fund](securities.xle)
+- [Equity](securities.equity) — Common stock or share. Direct ownership claim on a company.
+- [ETF](securities.etf) — Exchange-traded fund. Basket security with intraday liquidity.
+- [ETN](securities.etn) — Exchange-traded note. Unsecured debt instrument tracking an underlying index. Carries issuer credit risk.
+- [Exxon Mobil](securities.xom)
+- [Futures](securities.futures) — Standardized exchange-traded forward contract.
+- [iMGP DBi Managed Futures Strategy ETF](securities.dbmf)
+- [Index](securities.index) — An index value (e.g., SPX, VIX). Directly observable but not directly tradable.
+- [Intel Corporation](securities.intc)
+- [Invesco QQQ Trust](securities.qqq)
+- [iShares 20+ Year Treasury Bond ETF](securities.tlt)
+- [iShares 7-10 Year Treasury Bond ETF](securities.ief)
+- [iShares Gold Trust](securities.iau)
+- [iShares Russell 2000 ETF](securities.iwm)
+- [KFA Mount Lucas Managed Futures ETF](securities.kmlm)
+- [Lockheed Martin](securities.lmt)
+- [Long Treasury](securities.long-treasury) — Long-duration US Treasury exposure (20+ years).
+- [Managed Futures](securities.managed-futures) — Trend-following exposure across rates, commodities, and currencies via futures.
+- [Marvell Technology](securities.mrvl)
+- [Media and Entertainment](securities.media-entertainment) — Studios, streaming services, theme parks, sports rights.
+- [Medium Treasury](securities.medium-treasury) — Intermediate-duration US Treasury exposure (7-10 years).
+- [Micron Technology](securities.mu)
+- [Nasdaq Composite Index](securities.ixic)
+- [Northrop Grumman](securities.noc)
+- [NVIDIA](securities.nvda)
+- [Option](securities.option) — Options contract granting the right to buy or sell an underlying at a strike.
+- [Oracle](securities.orcl)
+- [Precious Metals](securities.precious-metals) — Gold, silver, platinum, and the miners or streamers producing them.
+- [Price As Of](securities.priceAsOf) — Date the referencePrice was observed.
+- [Reference Price](securities.referencePrice) — Approximate reference price at the security record's authoring time. Live execution should query the actual quote; this field is a sanity-check anchor for the…
+- [RTX Corporation](securities.rtx)
+- [S&P 500 Index](securities.spx)
+- [Sector](securities.~Sector) — Industry or asset-category sector classification. Open-ended - downstream packages may define additional sector instances beyond the starter set provided here.…
+- [Semiconductors](securities.semiconductors) — Chip designers, foundries, equipment makers, and adjacent IP companies.
+- [Software & Cloud Platforms](securities.software-cloud) — Hyperscale cloud platforms, enterprise software, and the large internet platform companies whose capex stories run through their cloud businesses. Distinct…
+- [SPDR Gold Shares ETF](securities.gld)
+- [SPDR S&P 500 ETF](securities.spy)
+- [Tech Hardware](securities.tech-hardware) — Networking equipment, servers, storage, and adjacent enterprise IT hardware companies. Distinct from semiconductors (chip designers / foundries) - the…
+- [The Walt Disney Company](securities.dis)
+- [Typed Asset Class](securities.typedAssetClass) — Typed AssetClass reference. Closed-taxonomy alternative to fin.assetClass (which is a string). Use whichever fits your consumer needs.
+- [Typed Sector](securities.typedSector) — Sector classification of the security. Used for thesis-to-security matching and exposure aggregation.
+- [United States Oil Fund](securities.uso)
+- [VanEck Gold Miners ETF](securities.gdx)
+- [Vanguard Total Stock Market ETF](securities.vti)
+- [Volatility](securities.volatility) — VIX-linked instruments and volatility products.
+
+---
+
+*Generated from worldview.genval.ai/securities@2.4.0. Edit the package, not this page.*

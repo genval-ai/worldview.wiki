@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" style="--kan-bg: #0a0e1a; --kan-bg-card: #0c1220; --kan-bg-elev: #162033; --kan-text: #e6eaf2; --kan-text-dim: #9aa5b8; --kan-text-faint: #6b7689; --kan-border: #1e293b; --kan-border-soft: #162033; --kan-accent: #38bdf8; --kan-accent-hover: #7dd3fc; --kan-badge-bg: rgba(56, 189, 248, 0.12); --kan-badge-fg: #7dd3fc; --kan-font-display: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'URW Palladio L', serif; --kan-font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; --kan-font-mono: ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, Menlo, monospace; --kan-radius: 6px; --kan-radius-sm: 3px; --kan-spacing-unit: 16px; --kan-line-height-body: 1.65; --kan-line-height-heading: 1.2;">
+<style>
+.tier-chip,.tier-icon,.tier-card{display:none}
+.tier-full{display:block}
+@media (max-width:400px){.tier-full{display:none}.tier-card{display:block}}
+@media (max-width:160px){.tier-card{display:none}.tier-icon{display:block}}
+@media (max-width:60px){.tier-icon{display:none}.tier-chip{display:block}}
+</style>
+<g class="tier-chip"><rect x="0" y="0" width="400" height="400" rx="88" fill="var(--kan-bg-elev)" stroke="var(--kan-border)" stroke-width="8"/>
+<svg x="84" y="84" width="232" height="232" viewBox="0 0 24 24" color="var(--kan-accent)"><rect x="3" y="14" width="5" height="7" rx="1" fill="currentColor"/>
+<rect x="10" y="9" width="5" height="12" rx="1" fill="currentColor"/>
+<rect x="17" y="4" width="5" height="17" rx="1" fill="currentColor"/></svg></g>
+<g class="tier-icon"><rect x="0" y="0" width="400" height="400" rx="48" fill="var(--kan-bg-elev)" stroke="var(--kan-border)" stroke-width="4"/>
+<svg x="124" y="64" width="152" height="152" viewBox="0 0 24 24" color="var(--kan-accent)"><rect x="3" y="14" width="5" height="7" rx="1" fill="currentColor"/>
+<rect x="10" y="9" width="5" height="12" rx="1" fill="currentColor"/>
+<rect x="17" y="4" width="5" height="17" rx="1" fill="currentColor"/></svg>
+<text x="200" y="296" text-anchor="middle" font-size="58" font-weight="700" fill="var(--kan-text)" font-family="var(--kan-font-display)">Strong</text>
+<text x="200" y="344" text-anchor="middle" font-size="28" fill="var(--kan-text-dim)" font-family="var(--kan-font-mono)">EVIDENCE</text></g>
+<g class="tier-card"><rect x="0" y="0" width="400" height="400" rx="14" fill="var(--kan-bg-card)" stroke="var(--kan-border)" stroke-width="2"/>
+<text x="36" y="52" font-size="12" fill="var(--kan-text-dim)" font-family="var(--kan-font-mono)">EVIDENCE</text>
+<svg x="36" y="68" width="116" height="116" viewBox="0 0 24 24" color="var(--kan-accent)"><rect x="3" y="14" width="5" height="7" rx="1" fill="currentColor"/>
+<rect x="10" y="9" width="5" height="12" rx="1" fill="currentColor"/>
+<rect x="17" y="4" width="5" height="17" rx="1" fill="currentColor"/></svg>
+<text x="172" y="132" font-size="40" font-weight="700" fill="var(--kan-text)" font-family="var(--kan-font-display)">Strong</text>
+<text x="172" y="166" font-size="15" fill="var(--kan-text-dim)" font-family="var(--kan-font-mono)">SIGNAL STRENGTH</text>
+<text x="36" y="266" font-size="11" fill="var(--kan-text-dim)" font-family="var(--kan-font-mono)">SOURCE</text>
+<text x="36" y="298" font-size="20" font-weight="600" fill="var(--kan-text)">CNBC</text></g>
+<g class="tier-full"><rect x="0" y="0" width="400" height="400" rx="14" fill="var(--kan-bg-card)" stroke="var(--kan-border)" stroke-width="2"/>
+<text x="24" y="44" font-size="11" fill="var(--kan-text-dim)" font-family="var(--kan-font-mono)">EVIDENCE</text>
+<svg x="24" y="60" width="108" height="108" viewBox="0 0 24 24" color="var(--kan-accent)"><rect x="3" y="14" width="5" height="7" rx="1" fill="currentColor"/>
+<rect x="10" y="9" width="5" height="12" rx="1" fill="currentColor"/>
+<rect x="17" y="4" width="5" height="17" rx="1" fill="currentColor"/></svg>
+<text x="150" y="118" font-size="36" font-weight="700" fill="var(--kan-text)" font-family="var(--kan-font-display)">Strong</text>
+<text x="150" y="150" font-size="14" fill="var(--kan-text-dim)" font-family="var(--kan-font-mono)">SIGNAL STRENGTH</text>
+<text x="24" y="226" font-size="11" fill="var(--kan-text-dim)" font-family="var(--kan-font-mono)">SOURCE</text>
+<text x="24" y="258" font-size="20" font-weight="600" fill="var(--kan-text)">CNBC</text>
+<text x="24" y="318" font-size="11" fill="var(--kan-text-dim)" font-family="var(--kan-font-mono)">TYPE</text>
+<text x="24" y="346" font-size="16" font-weight="600" fill="var(--kan-text)">MarketDataEvidence</text></g>
+</svg>
