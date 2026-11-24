@@ -2,15 +2,15 @@
 
 # iShares Russell 2000 ETF
 
-- **target weight:** -2.79%
+- **target weight:** -2.53%
 - **direction:** Short
 - **role:** Inverse Expression
 
 ![iShares Russell 2000 ETF](funds.holding-iwm.svg)
 
-2.79% short, down from 2.96% (-5.7%). The short shrinks: the alignment eased it to 0.70 after [IWM rose 4.7%](snapshots.ev-spy-qqq-iwm-oct29) on [3.4% growth](snapshots.ev-q3-gdp-advance-34-oct29), ending six windows of small-cap underperformance.
+2.53% short, down from 2.79% (-9.3%). The short shrinks: the equity thesis fell to 0.60 and the alignment eased the short to 0.68 as [payrolls of 165,000](snapshots.ev-oct-nfp-165k-nov6) weakened the recession channel.
 
-**+0.00 —** vs 1.1.7: -0.03 → -0.03
+**+0.00 —** vs 1.1.8: -0.03 → -0.03
 
 ## Theses funding this position
 
@@ -25,4 +25,4 @@ Every thesis whose alignment contributed weight here; edge weight is the thesis 
 
 ---
 
-*Generated from worldview.genval.ai/funds@1.1.8/holding-iwm. Edit the package, not this page.*
+*Generated from worldview.genval.ai/funds@1.1.9/holding-iwm. Edit the package, not this page.*

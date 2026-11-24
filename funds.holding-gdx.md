@@ -2,15 +2,15 @@
 
 # VanEck Gold Miners ETF
 
-- **target weight:** 3.20%
+- **target weight:** 2.95%
 - **direction:** Long
 - **role:** High-Beta Proxy
 
 ![VanEck Gold Miners ETF](funds.holding-gdx.svg)
 
-3.20% long, down from 3.38% (-5.3%). The gold thesis step plus an alignment easing to 0.71.
+2.95% long, down from 3.20% (-7.8%). [Gold structural debasement bid](snapshots.gold-debasement-bid) eased to 0.68 and the alignment eased GDX to 0.70 as [gold traded about 9% below October 29](snapshots.ev-gold-3658-nov24).
 
-**-0.00 —** vs 1.1.7: 0.03 → 0.03
+**-0.00 —** vs 1.1.8: 0.03 → 0.03
 
 ## Theses funding this position
 
@@ -25,4 +25,4 @@ Every thesis whose alignment contributed weight here; edge weight is the thesis 
 
 ---
 
-*Generated from worldview.genval.ai/funds@1.1.8/holding-gdx. Edit the package, not this page.*
+*Generated from worldview.genval.ai/funds@1.1.9/holding-gdx. Edit the package, not this page.*

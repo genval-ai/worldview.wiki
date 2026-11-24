@@ -1,7 +1,7 @@
 **[worldview.genval.ai](Home)**
 
 - [Thesis-Alignment Ontology](alignment)
-- [Alignment data - patch refresh against snapshot 4.1.0](alignments)
+- [Alignment data - patch refresh against snapshot 4.2.0](alignments)
 - [core](core)
 - [Derivatives Ontology](derivatives)
 - [Macro Drivers](drivers)
@@ -10,7 +10,7 @@
 - [Macro Factor Ontology](factors)
 - [finance](finance)
 - [Fund Ontology](fund)
-- [Fund data - driver-union reweight against snapshot 4.1.0 + alignments 2.0.6](funds)
+- [Fund data - driver-union reweight against snapshot 4.2.0 + alignments 2.0.7](funds)
 - [Thesis Horizon Ontology](horizons)
 - [indicators](indicators)
 - [regimes](regimes)

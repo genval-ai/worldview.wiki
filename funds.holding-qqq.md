@@ -2,15 +2,15 @@
 
 # Invesco QQQ Trust
 
-- **target weight:** 2.79%
+- **target weight:** 2.60%
 - **direction:** Long
 - **role:** High-Beta Proxy
 
 ![Invesco QQQ Trust](funds.holding-qqq.svg)
 
-2.79% long, down from 2.88% (-3.1%). The alignment eased QQQ to 0.70 as [the AI leadership sold off](snapshots.ev-alphabet-worst-day-oct29).
+2.60% long, down from 2.79% (-6.8%). The equity thesis fell to 0.60 with QQQ held at 0.70.
 
-**-0.00 —** vs 1.1.7: 0.03 → 0.03
+**-0.00 —** vs 1.1.8: 0.03 → 0.03
 
 ## Theses funding this position
 
@@ -25,4 +25,4 @@ Every thesis whose alignment contributed weight here; edge weight is the thesis 
 
 ---
 
-*Generated from worldview.genval.ai/funds@1.1.8/holding-qqq. Edit the package, not this page.*
+*Generated from worldview.genval.ai/funds@1.1.9/holding-qqq. Edit the package, not this page.*

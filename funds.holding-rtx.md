@@ -2,15 +2,15 @@
 
 # RTX Corporation
 
-- **target weight:** 4.72%
+- **target weight:** 4.69%
 - **direction:** Long
 - **role:** Alternate Vehicle
 
 ![RTX Corporation](funds.holding-rtx.svg)
 
-4.72% long, up from 4.28% (10.3%). The rearmament thesis step plus an alignment lift to 0.90 on [Tomahawk and AMRAAM multi-year contracts and a $340B backlog](snapshots.ev-rtx-q3-backlog-340b-oct20).
+4.69% long, down from 4.72% (-0.6%). [Iran war rearmament cycle](snapshots.iran-war-rearmament) eased to 0.86 and the alignment eased RTX to 0.88 on appropriations risk; nearly flat after renormalisation.
 
-**+0.00 —** vs 1.1.7: 0.04 → 0.05
+**-0.00 —** vs 1.1.8: 0.05 → 0.05
 
 ## Theses funding this position
 
@@ -25,4 +25,4 @@ Every thesis whose alignment contributed weight here; edge weight is the thesis 
 
 ---
 
-*Generated from worldview.genval.ai/funds@1.1.8/holding-rtx. Edit the package, not this page.*
+*Generated from worldview.genval.ai/funds@1.1.9/holding-rtx. Edit the package, not this page.*

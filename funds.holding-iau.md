@@ -2,15 +2,15 @@
 
 # iShares Gold Trust
 
-- **target weight:** 3.87%
+- **target weight:** 3.63%
 - **direction:** Long
 - **role:** Alternate Vehicle
 
 ![iShares Gold Trust](funds.holding-iau.svg)
 
-3.87% long, down from 4.04% (-4.2%). Single-thesis bullion alternate; the trim is the gold thesis's 0.82 to 0.79.
+3.63% long, down from 3.87% (-6.2%). [Gold structural debasement bid](snapshots.gold-debasement-bid) eased 0.79 to 0.68 with IAU held at 0.86 in the alignment.
 
-**-0.00 —** vs 1.1.7: 0.04 → 0.04
+**-0.00 —** vs 1.1.8: 0.04 → 0.04
 
 ## Theses funding this position
 
@@ -25,4 +25,4 @@ Every thesis whose alignment contributed weight here; edge weight is the thesis 
 
 ---
 
-*Generated from worldview.genval.ai/funds@1.1.8/holding-iau. Edit the package, not this page.*
+*Generated from worldview.genval.ai/funds@1.1.9/holding-iau. Edit the package, not this page.*

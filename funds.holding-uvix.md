@@ -2,15 +2,15 @@
 
 # 2x Long VIX Futures ETF
 
-- **target weight:** 3.07%
+- **target weight:** 3.05%
 - **direction:** Long
 - **role:** Hedge
 
 ![2x Long VIX Futures ETF](funds.holding-uvix.svg)
 
-3.07% long, down from 3.12% (-1.6%). The alignment eased the hedge to 0.77 after [it spiked and finished flat](snapshots.ev-uvix-tlt-ief-oct29), on an unchanged equity thesis.
+3.05% long, down from 3.07% (-0.7%). The equity thesis fell to 0.60, but the alignment firmed the hedge to 0.82 after [the VIX rose above 30](snapshots.ev-spx-correction-vix-above-30-nov20), so it holds its weight.
 
-**-0.00 —** vs 1.1.7: 0.03 → 0.03
+**-0.00 —** vs 1.1.8: 0.03 → 0.03
 
 ## Theses funding this position
 
@@ -25,4 +25,4 @@ Every thesis whose alignment contributed weight here; edge weight is the thesis 
 
 ---
 
-*Generated from worldview.genval.ai/funds@1.1.8/holding-uvix. Edit the package, not this page.*
+*Generated from worldview.genval.ai/funds@1.1.9/holding-uvix. Edit the package, not this page.*

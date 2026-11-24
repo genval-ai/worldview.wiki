@@ -2,15 +2,15 @@
 
 # Oracle
 
-- **target weight:** 3.82%
+- **target weight:** 3.92%
 - **direction:** Long
 - **role:** Alternate Vehicle
 
 ![Oracle](funds.holding-orcl.svg)
 
-3.82% long, up from 3.77% (1.3%). Up despite the AI thesis step: the alignment lifted ORCL to 0.77 on [its $20B funding cap and $225B fiscal-2030 target](snapshots.ev-orcl-investor-day-225b-oct28).
+3.92% long, up from 3.82% (+2.6%). Held at 0.77 in the alignment; up on renormalisation as [AI capex sustained but with China decoupling tail risk](snapshots.ai-capex-cycle-with-china-tail) eased less than the book.
 
-**+0.00 —** vs 1.1.7: 0.04 → 0.04
+**+0.00 —** vs 1.1.8: 0.04 → 0.04
 
 ## Theses funding this position
 
@@ -25,4 +25,4 @@ Every thesis whose alignment contributed weight here; edge weight is the thesis 
 
 ---
 
-*Generated from worldview.genval.ai/funds@1.1.8/holding-orcl. Edit the package, not this page.*
+*Generated from worldview.genval.ai/funds@1.1.9/holding-orcl. Edit the package, not this page.*

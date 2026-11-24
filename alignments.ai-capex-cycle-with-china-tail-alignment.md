@@ -6,9 +6,9 @@
 
 The skill's conviction in this thesis-to-securities mapping — independent of the thesis's own confidence.
 
-Beta(30.5, 5.8) · μ 0.84
+Beta(31.7, 6.5) · μ 0.83
 
-Membership unchanged; `alignmentConfidence` eases 0.85 to 0.84. [AI capex sustained but with China decoupling tail risk](snapshots.ai-capex-cycle-with-china-tail) eased on [record capex without raised outlooks](snapshots.ev-hyperscaler-capex-q3-no-raise-oct28) and [Alphabet's negative free cash flow](snapshots.ev-alphabet-worst-day-oct29). The financing concern moved from the supplier side to the buyer side: [Oracle's $20B funding cap](snapshots.ev-orcl-investor-day-225b-oct28) eases it at ORCL, which firms, while NVDA eases a point as [the chip names turned lower at the window's end](snapshots.ev-ai-complex-closes-oct29). MU firms a point on a positive window.
+Membership and order unchanged; `alignmentConfidence` eases 0.84 to 0.83. [AI capex sustained but with China decoupling tail risk](snapshots.ai-capex-cycle-with-china-tail) eased 0.87 to 0.82. [Nvidia beat and guided to about $130B](snapshots.ev-nvda-q3-fy27-1158b-guide-130b-nov17), but [the BIS rule closed third-country leasing to China](snapshots.ev-bis-china-data-center-rule-nov16), and [Huang resigned](snapshots.ev-nvda-huang-resigns-kress-interim-nov12) and [was reinstated eleven days later](snapshots.ev-nvda-huang-reinstated-trump-nov23). NVDA keeps its mean, since five new items name it directly, and its band widens on governance and export-compliance risk. AMD eases on the same export rule. The VIX, named in [one new item](snapshots.ev-spx-correction-vix-above-30-nov20), is an index rather than a vehicle for this thesis and is left out.
 
 ## Aligned securities
 
@@ -20,37 +20,18 @@ Ranked candidates, highest structural fit first.
 
 How strongly this security participates if the thesis fully plays out.
 
-Beta(53.6, 6.6) · μ 0.89
+Beta(23.3, 2.9) · μ 0.89
 
-Eased 0.90 to 0.89. [NVDA fell 3.5% on the window and traded near 207 on October 30](snapshots.ev-ai-complex-closes-oct29) as [Alphabet's results raised the return-on-capex question](snapshots.ev-alphabet-worst-day-oct29). **Primary-vehicle** on liquidity and breadth.
+Held at 0.89 with the band widened from 0.04. [Up 31.5% in a day on Huang's return](snapshots.ev-nvda-31pct-day-dec-hike-certain-nov23) after [a beat that assumes no China data center revenue](snapshots.ev-nvda-q3-fy27-1158b-guide-130b-nov17); the CEO's exit and return, and an export-compliance investigation, widen the judgment. **Primary-vehicle** on liquidity and breadth.
 
 - **aligned security:** [NVIDIA](securities.nvda)
 - **security role:** [Primary Vehicle](alignment.role-primary-vehicle)
 - **allocation direction:** [Long](alignment.direction-long)
 - **alignment strength:**
   - **Mean:** 0.89
-  - **Standard Deviation:** 0.04
-  - **Beta Alpha:** 53.6
-  - **Beta Beta:** 6.6
-
-### Advanced Micro Devices
-
-#### Alignment strength
-
-How strongly this security participates if the thesis fully plays out.
-
-Beta(36.3, 4.9) · μ 0.88
-
-Held at 0.88. [AMD was down 0.8% to October 29 and fell about 9% on October 30](snapshots.ev-ai-complex-closes-oct29) - high momentum risk in both directions, with the structural fit unchanged.
-
-- **aligned security:** [Advanced Micro Devices](securities.amd)
-- **security role:** [Alternate Vehicle](alignment.role-alternate-vehicle)
-- **allocation direction:** [Long](alignment.direction-long)
-- **alignment strength:**
-  - **Mean:** 0.88
-  - **Standard Deviation:** 0.05
-  - **Beta Alpha:** 36.3
-  - **Beta Beta:** 4.9
+  - **Standard Deviation:** 0.06
+  - **Beta Alpha:** 23.3
+  - **Beta Beta:** 2.9
 
 ### Broadcom
 
@@ -60,7 +41,7 @@ How strongly this security participates if the thesis fully plays out.
 
 Beta(38.5, 5.8) · μ 0.87
 
-Held at 0.87. [AVGO was flat to October 29](snapshots.ev-ai-complex-closes-oct29); custom silicon for the hyperscalers that are still spending at record levels.
+Held at 0.87. Custom silicon for US hyperscalers, the least exposed of the chip names to [the third-country rule](snapshots.ev-bis-china-data-center-rule-nov16).
 
 - **aligned security:** [Broadcom](securities.avgo)
 - **security role:** [Alternate Vehicle](alignment.role-alternate-vehicle)
@@ -71,6 +52,25 @@ Held at 0.87. [AVGO was flat to October 29](snapshots.ev-ai-complex-closes-oct29
   - **Beta Alpha:** 38.5
   - **Beta Beta:** 5.8
 
+### Advanced Micro Devices
+
+#### Alignment strength
+
+How strongly this security participates if the thesis fully plays out.
+
+Beta(27.9, 4.5) · μ 0.86
+
+Eased 0.88 to 0.86. [The BIS rule](snapshots.ev-bis-china-data-center-rule-nov16) reaches every advanced accelerator sold through third-country data centers, and no new item shows AMD's demand.
+
+- **aligned security:** [Advanced Micro Devices](securities.amd)
+- **security role:** [Alternate Vehicle](alignment.role-alternate-vehicle)
+- **allocation direction:** [Long](alignment.direction-long)
+- **alignment strength:**
+  - **Mean:** 0.86
+  - **Standard Deviation:** 0.06
+  - **Beta Alpha:** 27.9
+  - **Beta Beta:** 4.5
+
 ### Oracle
 
 #### Alignment strength
@@ -79,7 +79,7 @@ How strongly this security participates if the thesis fully plays out.
 
 Beta(16.1, 4.8) · μ 0.77
 
-Firmed 0.74 to 0.77. [A $20B cap on new funding, positive free cash flow from fiscal 2028 and a $225B fiscal-2030 revenue target](snapshots.ev-orcl-investor-day-225b-oct28) answer the financing concern that marked it down in 2.0.5; [the stock rose 6.9% on the window](snapshots.ev-ai-complex-closes-oct29).
+Held at 0.77. No new item names it; its funding cap still answers the financing concern.
 
 - **aligned security:** [Oracle](securities.orcl)
 - **security role:** [Alternate Vehicle](alignment.role-alternate-vehicle)
@@ -98,7 +98,7 @@ How strongly this security participates if the thesis fully plays out.
 
 Beta(13.1, 4.1) · μ 0.76
 
-Firmed 0.75 to 0.76. [MU rose 2.2% to October 29 after reaching 983 on October 28](snapshots.ev-ai-complex-closes-oct29). **High-beta-proxy** on memory pricing, with a wide band for its swings.
+Held at 0.76. No new item names it. **High-beta-proxy** on memory pricing, with a wide band for its swings.
 
 - **aligned security:** [Micron Technology](securities.mu)
 - **security role:** [High-Beta Proxy](alignment.role-high-beta-proxy)
@@ -111,4 +111,4 @@ Firmed 0.75 to 0.76. [MU rose 2.2% to October 29 after reaching 983 on October 2
 
 ---
 
-*Generated from worldview.genval.ai/alignments@2.0.6/ai-capex-cycle-with-china-tail-alignment. Edit the package, not this page.*
+*Generated from worldview.genval.ai/alignments@2.0.7/ai-capex-cycle-with-china-tail-alignment. Edit the package, not this page.*

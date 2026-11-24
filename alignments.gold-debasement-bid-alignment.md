@@ -8,7 +8,7 @@ The skill's conviction in this thesis-to-securities mapping — independent of t
 
 Beta(40.6, 6.6) · μ 0.86
 
-Membership and order unchanged; `alignmentConfidence` eases 0.87 to 0.86. [Gold structural debasement bid](snapshots.gold-debasement-bid) fell because [gold declined while yields eased](snapshots.ev-gld-gdx-oct29), a fact about the thesis rather than about whether the bullion vehicles express it, so GLD and IAU hold. [GDX fell 2.5% against GLD's 2.0%](snapshots.ev-gld-gdx-oct29) - less amplification than recent windows - and eases a point.
+Membership and order unchanged; `alignmentConfidence` held at 0.86. [Gold structural debasement bid](snapshots.gold-debasement-bid) fell 0.79 to 0.68 as [gold reached a 14-month low](snapshots.ev-gold-14-month-low-3739-nov18) on a priced hike - again a fact about the thesis, not the vehicles. [Gold ETFs added 211 tonnes to record holdings in Q3](snapshots.ev-gold-demand-q3-central-banks-321t-nov3), so the bullion ETFs remain how the bid is expressed, and they hold. GDX eases a point as its leverage keeps working downward. NVDA is named in [one new supporting item](snapshots.ev-nvda-31pct-day-dec-hike-certain-nov23) for its rate signal, not as a gold vehicle, and is left out.
 
 ## Aligned securities
 
@@ -22,7 +22,7 @@ How strongly this security participates if the thesis fully plays out.
 
 Beta(74.3, 6.5) · μ 0.92
 
-Held at 0.92. [GLD tracked bullion to 368.57](snapshots.ev-gld-gdx-oct29). **Primary liquid vehicle** named in the thesisStatement.
+Held at 0.92. Named in the thesisStatement; [ETF holdings reached a record 4,256 tonnes](snapshots.ev-gold-demand-q3-central-banks-321t-nov3) as [central banks bought 321 tonnes](snapshots.ev-gold-demand-q3-central-banks-321t-nov3). **Primary liquid vehicle**.
 
 - **aligned security:** [SPDR Gold Shares ETF](securities.gld)
 - **security role:** [Primary Vehicle](alignment.role-primary-vehicle)
@@ -58,19 +58,19 @@ Held at 0.86. Structurally equivalent to [GLD](securities.gld) with a lower expe
 
 How strongly this security participates if the thesis fully plays out.
 
-Beta(17.3, 7.1) · μ 0.71
+Beta(17.4, 7.5) · μ 0.70
 
-Eased 0.72 to 0.71. [GDX fell 2.5% to 81.33 and traded near 77 on October 30](snapshots.ev-gld-gdx-oct29). **High-beta-proxy** whose leverage keeps working downward.
+Eased 0.71 to 0.70. [Gold traded about 9% below October 29](snapshots.ev-gold-3658-nov24); the miners amplify that move. **High-beta-proxy**.
 
 - **aligned security:** [VanEck Gold Miners ETF](securities.gdx)
 - **security role:** [High-Beta Proxy](alignment.role-high-beta-proxy)
 - **allocation direction:** [Long](alignment.direction-long)
 - **alignment strength:**
-  - **Mean:** 0.71
+  - **Mean:** 0.7
   - **Standard Deviation:** 0.09
-  - **Beta Alpha:** 17.3
-  - **Beta Beta:** 7.1
+  - **Beta Alpha:** 17.4
+  - **Beta Beta:** 7.5
 
 ---
 
-*Generated from worldview.genval.ai/alignments@2.0.6/gold-debasement-bid-alignment. Edit the package, not this page.*
+*Generated from worldview.genval.ai/alignments@2.0.7/gold-debasement-bid-alignment. Edit the package, not this page.*

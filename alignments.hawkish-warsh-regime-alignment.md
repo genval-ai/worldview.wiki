@@ -6,9 +6,9 @@
 
 The skill's conviction in this thesis-to-securities mapping — independent of the thesis's own confidence.
 
-Beta(22, 8.5) · μ 0.72
+Beta(21.5, 7.6) · μ 0.74
 
-Membership and order unchanged; `alignmentConfidence` eases 0.73 to 0.72. [Hawkish Warsh regime and higher-for-longer](snapshots.hawkish-warsh-regime) firmed on [two hike dissents and December priced](snapshots.ev-fomc-oct28-hold-two-hike-dissents), but the duration shorts expressing it lost ground as [the long end retraced from its 24-year high](snapshots.ev-10y-505-30y-537-oct28) and [TLT rose 3.3%](snapshots.ev-uvix-tlt-ief-oct29). A regime that holds the front end while the long end eases is better expressed at the belly than in duration, so TLT eases more than IEF. The managed-futures legs hold.
+Membership and order unchanged; `alignmentConfidence` firms 0.72 to 0.74. [Hawkish Warsh regime and higher-for-longer](snapshots.hawkish-warsh-regime) firmed 0.92 to 0.94: [almost all participants expect further hikes](snapshots.ev-fomc-minutes-oct-further-hikes-nov18), [Waller wants half a point in December](snapshots.ev-waller-half-point-december-nov18), and [a December hike is priced as certain](snapshots.ev-nvda-31pct-day-dec-hike-certain-nov23). The long end rose to [5.125% on the 10-year](snapshots.ev-10y-5125-trump-no-deal-nov12) and fell back to 4.92%, so TLT holds, while a hiking path is expressed most directly at the belly, so IEF firms. The managed-futures legs hold.
 
 ## Aligned securities
 
@@ -22,7 +22,7 @@ How strongly this security participates if the thesis fully plays out.
 
 Beta(23.1, 4.7) · μ 0.83
 
-Eased 0.85 to 0.83 with the band widened. [TLT rose 3.3% to 81.49](snapshots.ev-uvix-tlt-ief-oct29) as [the thirty-year fell to 5.37% from 5.52%](snapshots.ev-10y-505-30y-537-oct28). **Inverse-expression** of a durable regime whose long-end premium has partly unwound.
+Held at 0.83. [The 30-year reached 5.449%](snapshots.ev-10y-5125-trump-no-deal-nov12) before the long end retraced to [a 4.92% 10-year](snapshots.ev-nvda-31pct-day-dec-hike-certain-nov23). **Inverse-expression** of a durable regime.
 
 - **aligned security:** [iShares 20+ Year Treasury Bond ETF](securities.tlt)
 - **security role:** [Inverse Expression](alignment.role-inverse-expression)
@@ -39,18 +39,18 @@ Eased 0.85 to 0.83 with the band widened. [TLT rose 3.3% to 81.49](snapshots.ev-
 
 How strongly this security participates if the thesis fully plays out.
 
-Beta(22, 8.5) · μ 0.72
+Beta(27.5, 8.7) · μ 0.76
 
-Eased 0.73 to 0.72. [IEF rose 1.7%](snapshots.ev-uvix-tlt-ief-oct29), but [December is priced for a hike](snapshots.ev-fomc-oct28-hold-two-hike-dissents), which supports the belly short more than the duration short.
+Firmed 0.72 to 0.76. [A half-point December hike under discussion](snapshots.ev-waller-half-point-december-nov18) and [further hikes in the minutes](snapshots.ev-fomc-minutes-oct-further-hikes-nov18) bear on the belly first.
 
 - **aligned security:** [iShares 7-10 Year Treasury Bond ETF](securities.ief)
 - **security role:** [Inverse Expression](alignment.role-inverse-expression)
 - **allocation direction:** [Short](alignment.direction-short)
 - **alignment strength:**
-  - **Mean:** 0.72
-  - **Standard Deviation:** 0.08
-  - **Beta Alpha:** 22
-  - **Beta Beta:** 8.5
+  - **Mean:** 0.76
+  - **Standard Deviation:** 0.07
+  - **Beta Alpha:** 27.5
+  - **Beta Beta:** 8.7
 
 ### iMGP DBi Managed Futures Strategy ETF
 
@@ -92,4 +92,4 @@ Held at 0.52. A second trend-following vehicle; kept at the bottom as a diversif
 
 ---
 
-*Generated from worldview.genval.ai/alignments@2.0.6/hawkish-warsh-regime-alignment. Edit the package, not this page.*
+*Generated from worldview.genval.ai/alignments@2.0.7/hawkish-warsh-regime-alignment. Edit the package, not this page.*

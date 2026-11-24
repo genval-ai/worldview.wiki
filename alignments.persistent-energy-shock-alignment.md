@@ -6,9 +6,9 @@
 
 The skill's conviction in this thesis-to-securities mapping — independent of the thesis's own confidence.
 
-Beta(34, 4.2) · μ 0.89
+Beta(36.3, 4.9) · μ 0.88
 
-Membership and order unchanged; `alignmentConfidence` firms 0.88 to 0.89. [Persistent energy premium](snapshots.persistent-energy-shock) was re-struck in the spot market - [transits collapsed](snapshots.ev-hormuz-flows-crash-attacks-oct14) and [Brent rose about 13%](snapshots.ev-brent-11488-oct29) - and [USO led the producers](snapshots.ev-energy-complex-oct29), the reverse of last window. USO firms to within a point of XLE, which keeps primary on liquidity; CVX firms as the strongest producer and XLE eases a point.
+Membership and order unchanged; `alignmentConfidence` eases 0.89 to 0.88. [Persistent energy premium](snapshots.persistent-energy-shock) fell 0.91 to 0.83 on [Brent's 22% fall](snapshots.ev-brent-8937-three-month-low-nov23) and [the IEA's forecast surplus](snapshots.ev-iea-omr-q4-surplus-17mbd-nov13), a fact about the thesis rather than about which vehicles express it. The strait is still closed ([Birol sees no credible pathway back to February](snapshots.ev-birol-no-credible-pathway-hormuz-nov18)) and [Saudi refining and Gulf tankers were struck](snapshots.ev-houthi-rabigh-refinery-tankers-struck-nov22), so the producers keep their fit. USO eases a point: the spot premium is what unwound fastest.
 
 ## Aligned securities
 
@@ -22,7 +22,7 @@ How strongly this security participates if the thesis fully plays out.
 
 Beta(34, 4.2) · μ 0.89
 
-Eased 0.90 to 0.89. [XLE rose 1.6%](snapshots.ev-energy-complex-oct29) against crude's re-rating; the liquid sector expression still carries the densest evidence. **Primary-vehicle**.
+Held at 0.89. The liquid sector expression with the densest evidence; [attacks on Saudi infrastructure](snapshots.ev-houthi-aramco-riyadh-pipeline-nov8) keep the supply-risk channel live. **Primary-vehicle**.
 
 - **aligned security:** [Energy Select Sector SPDR Fund](securities.xle)
 - **security role:** [Primary Vehicle](alignment.role-primary-vehicle)
@@ -39,18 +39,18 @@ Eased 0.90 to 0.89. [XLE rose 1.6%](snapshots.ev-energy-complex-oct29) against c
 
 How strongly this security participates if the thesis fully plays out.
 
-Beta(24.9, 3.4) · μ 0.88
+Beta(26.5, 4) · μ 0.87
 
-Firmed 0.86 to 0.88 with the band tightened. [USO rose 9.5% to 168.19](snapshots.ev-energy-complex-oct29) as [the strait closed again](snapshots.ev-hormuz-flows-crash-attacks-oct14) - a premium re-struck in the spot price is the commodity vehicle's case.
+Eased 0.88 to 0.87. [Brent's steepest weekly fall since 2020](snapshots.ev-trump-strikes-unlikely-brent-9297-nov9) and [a three-month low at $89.37](snapshots.ev-brent-8937-three-month-low-nov23) show the commodity vehicle gives back a premium fastest when the strait's risk is repriced.
 
 - **aligned security:** [United States Oil Fund](securities.uso)
 - **security role:** [Alternate Vehicle](alignment.role-alternate-vehicle)
 - **allocation direction:** [Long](alignment.direction-long)
 - **alignment strength:**
-  - **Mean:** 0.88
+  - **Mean:** 0.87
   - **Standard Deviation:** 0.06
-  - **Beta Alpha:** 24.9
-  - **Beta Beta:** 3.4
+  - **Beta Alpha:** 26.5
+  - **Beta Beta:** 4
 
 ### Exxon Mobil
 
@@ -60,7 +60,7 @@ How strongly this security participates if the thesis fully plays out.
 
 Beta(29.3, 5.2) · μ 0.85
 
-Held at 0.85. [XOM rose 3.5% to 183.29](snapshots.ev-energy-complex-oct29), tracking the sector.
+Held at 0.85. An integrated producer tracking the sector; no new evidence names it.
 
 - **aligned security:** [Exxon Mobil](securities.xom)
 - **security role:** [Alternate Vehicle](alignment.role-alternate-vehicle)
@@ -79,7 +79,7 @@ How strongly this security participates if the thesis fully plays out.
 
 Beta(30.5, 5.8) · μ 0.84
 
-Firmed 0.83 to 0.84. [CVX rose 4.2% to 231.46](snapshots.ev-energy-complex-oct29), the strongest producer for a second window.
+Held at 0.84. An integrated producer tracking the sector; no new evidence names it.
 
 - **aligned security:** [Chevron](securities.cvx)
 - **security role:** [Alternate Vehicle](alignment.role-alternate-vehicle)
@@ -92,4 +92,4 @@ Firmed 0.83 to 0.84. [CVX rose 4.2% to 231.46](snapshots.ev-energy-complex-oct29
 
 ---
 
-*Generated from worldview.genval.ai/alignments@2.0.6/persistent-energy-shock-alignment. Edit the package, not this page.*
+*Generated from worldview.genval.ai/alignments@2.0.7/persistent-energy-shock-alignment. Edit the package, not this page.*

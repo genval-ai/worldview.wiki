@@ -1,6 +1,6 @@
-# Alignment data - patch refresh against snapshot 4.1.0
+# Alignment data - patch refresh against snapshot 4.2.0
 
-Patch refresh of the public alignment data, re-derived against worldview snapshot 4.1.0 (Friday October 30 - the defense primes reported record backlogs as PAC-3, Tomahawk and AMRAAM converted to multi-year contracts; Hormuz transits collapsed again and Brent rose about 13% in October to $114.88; the Fed held 10-2 with two dissents for a hike; Q3 GDP grew 3.4% with core PCE at 3.1%; hyperscaler capex set records without raised outlooks; gold fell as yields eased). Same seven wv.active theses as 2.0.5, so a patch, and no basket changes membership. The defense basket firms across the board on contracted munitions; the commodity closes the gap to the producers in energy; the duration shorts and the IWM short ease as yields fell and small caps rallied; ORCL firms on its funding cap. No securities bump. Superseded by the next operator refresh.
+Patch refresh of the public alignment data, re-derived against worldview snapshot 4.2.0 (Tuesday November 24 - Democrats won both chambers and the defense names fell on budget fears; the October minutes, Waller and a certain December hike firmed the hawkish regime; Brent fell about 22% to a three-month low as the IEA forecast a surplus; Nvidia beat, lost and regained its CEO, and the S&P 500 corrected with the VIX above 30 before its best day since April 2025). Same seven wv.active theses as 2.0.6, so a patch, and no basket changes membership. The energy legs of the stagflation basket ease as the energy input to inflation turns and the rate legs firm; the defense basket eases on appropriations risk; the UVIX hedge firms; IEF firms in the hawkish basket; NVDA's band widens on governance and export-compliance risk. No securities bump. Superseded by the next operator refresh.
 
 - [AI capex cycle alignment](alignments.ai-capex-cycle-with-china-tail-alignment)
 - [Equity melt-up versus recession risk alignment](alignments.equity-melt-up-vs-recession-risk-alignment)
@@ -9,8 +9,8 @@ Patch refresh of the public alignment data, re-derived against worldview snapsho
 - [Iran war rearmament alignment](alignments.iran-war-rearmament-alignment)
 - [Persistent energy shock alignment](alignments.persistent-energy-shock-alignment)
 - [Stagflation risk alignment](alignments.stagflation-risk-alignment)
-- [Thesis alignments (2.0.6 - patch refresh against snapshot 4.1.0, the Friday October 30 moment - record defense backlogs on multi-year munitions contracts, a re-struck energy premium with Brent at $114.88, a 10-2 Fed hold with two dissents for a hike, 3.4% Q3 growth, and an AI sell-off on capex returns; no membership changes, the defense basket firms, USO closes on XLE, ORCL firms on its funding cap, and the duration and small-cap shorts ease)](alignments.view)
+- [Thesis alignments (2.0.7 - patch refresh against snapshot 4.2.0, the Tuesday November 24 moment - a Democratic Congress and a defense selloff, a certain December hike with a half point discussed, Brent at a three-month low on a forecast surplus, Nvidia's beat and its CEO's exit and return, and an S&P 500 correction followed by its best day since April 2025; no membership changes, the stagflation energy legs and the defense basket ease, UVIX and IEF firm)](alignments.view)
 
 ---
 
-*Generated from worldview.genval.ai/alignments@2.0.6. Edit the package, not this page.*
+*Generated from worldview.genval.ai/alignments@2.0.7. Edit the package, not this page.*

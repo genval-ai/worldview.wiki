@@ -2,15 +2,15 @@
 
 # Broadcom
 
-- **target weight:** 4.31%
+- **target weight:** 4.42%
 - **direction:** Long
 - **role:** Alternate Vehicle
 
 ![Broadcom](funds.holding-avgo.svg)
 
-4.31% long, down from 4.43% (-2.7%). The AI thesis step on an unchanged 0.87 alignment.
+4.42% long, up from 4.31% (+2.6%). Held at 0.87 in the alignment as the chip name least exposed to [the third-country rule](snapshots.ev-bis-china-data-center-rule-nov16); up on renormalisation.
 
-**-0.00 —** vs 1.1.7: 0.04 → 0.04
+**+0.00 —** vs 1.1.8: 0.04 → 0.04
 
 ## Theses funding this position
 
@@ -25,4 +25,4 @@ Every thesis whose alignment contributed weight here; edge weight is the thesis 
 
 ---
 
-*Generated from worldview.genval.ai/funds@1.1.8/holding-avgo. Edit the package, not this page.*
+*Generated from worldview.genval.ai/funds@1.1.9/holding-avgo. Edit the package, not this page.*

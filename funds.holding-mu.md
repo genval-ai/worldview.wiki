@@ -2,15 +2,15 @@
 
 # Micron Technology
 
-- **target weight:** 3.77%
+- **target weight:** 3.87%
 - **direction:** Long
 - **role:** High-Beta Proxy
 
 ![Micron Technology](funds.holding-mu.svg)
 
-3.77% long, down from 3.82% (-1.3%). The AI thesis step, largely offset by an alignment lift to 0.76.
+3.87% long, up from 3.77% (+2.7%). Held at 0.76 in the alignment; up on renormalisation as [AI capex sustained but with China decoupling tail risk](snapshots.ai-capex-cycle-with-china-tail) eased less than the book.
 
-**-0.00 —** vs 1.1.7: 0.04 → 0.04
+**+0.00 —** vs 1.1.8: 0.04 → 0.04
 
 ## Theses funding this position
 
@@ -25,4 +25,4 @@ Every thesis whose alignment contributed weight here; edge weight is the thesis 
 
 ---
 
-*Generated from worldview.genval.ai/funds@1.1.8/holding-mu. Edit the package, not this page.*
+*Generated from worldview.genval.ai/funds@1.1.9/holding-mu. Edit the package, not this page.*

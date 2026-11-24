@@ -2,15 +2,15 @@
 
 # Exxon Mobil
 
-- **target weight:** 4.41%
+- **target weight:** 4.38%
 - **direction:** Long
 - **role:** Alternate Vehicle
 
 ![Exxon Mobil](funds.holding-xom.svg)
 
-4.41% long, up from 4.28% (3.0%). The energy thesis step on an unchanged 0.85 alignment.
+4.38% long, down from 4.41% (-0.7%). The energy thesis eased to 0.83 with XOM held at 0.85; nearly flat after renormalisation.
 
-**+0.00 —** vs 1.1.7: 0.04 → 0.04
+**-0.00 —** vs 1.1.8: 0.04 → 0.04
 
 ## Theses funding this position
 
@@ -25,4 +25,4 @@ Every thesis whose alignment contributed weight here; edge weight is the thesis 
 
 ---
 
-*Generated from worldview.genval.ai/funds@1.1.8/holding-xom. Edit the package, not this page.*
+*Generated from worldview.genval.ai/funds@1.1.9/holding-xom. Edit the package, not this page.*

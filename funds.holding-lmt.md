@@ -2,15 +2,15 @@
 
 # Lockheed Martin
 
-- **target weight:** 4.88%
+- **target weight:** 4.85%
 - **direction:** Long
 - **role:** Primary Vehicle
 
 ![Lockheed Martin](funds.holding-lmt.svg)
 
-4.88% long, up from 4.43% (10.2%). [Iran war rearmament cycle](snapshots.iran-war-rearmament) stepped 0.86 to 0.92 on contracted procurement, and the alignment lifted LMT to 0.93 on [a record $292B backlog with the $52.5B PAC-3 multi-year](snapshots.ev-lmt-q3-backlog-292b-oct22).
+4.85% long, down from 4.88% (-0.6%). [Iran war rearmament cycle](snapshots.iran-war-rearmament) eased 0.92 to 0.86 and the alignment eased LMT to 0.91 after [the defense names fell on the Democratic sweep](snapshots.ev-defense-stocks-slide-democratic-sweep-nov4); renormalisation against a book that fell almost everywhere leaves it nearly flat.
 
-**+0.00 —** vs 1.1.7: 0.04 → 0.05
+**-0.00 —** vs 1.1.8: 0.05 → 0.05
 
 ## Theses funding this position
 
@@ -25,4 +25,4 @@ Every thesis whose alignment contributed weight here; edge weight is the thesis 
 
 ---
 
-*Generated from worldview.genval.ai/funds@1.1.8/holding-lmt. Edit the package, not this page.*
+*Generated from worldview.genval.ai/funds@1.1.9/holding-lmt. Edit the package, not this page.*

@@ -2,15 +2,15 @@
 
 # Vanguard Total Stock Market ETF
 
-- **target weight:** 2.99%
+- **target weight:** 2.79%
 - **direction:** Long
 - **role:** Alternate Vehicle
 
 ![Vanguard Total Stock Market ETF](funds.holding-vti.svg)
 
-2.99% long, up from 2.96% (1.0%). Up slightly as the alignment lifted VTI to 0.75 on [the small-cap rally](snapshots.ev-spy-qqq-iwm-oct29).
+2.79% long, down from 2.99% (-6.7%). The equity thesis fell to 0.60 with VTI held at 0.75.
 
-**+0.00 —** vs 1.1.7: 0.03 → 0.03
+**-0.00 —** vs 1.1.8: 0.03 → 0.03
 
 ## Theses funding this position
 
@@ -25,4 +25,4 @@ Every thesis whose alignment contributed weight here; edge weight is the thesis 
 
 ---
 
-*Generated from worldview.genval.ai/funds@1.1.8/holding-vti. Edit the package, not this page.*
+*Generated from worldview.genval.ai/funds@1.1.9/holding-vti. Edit the package, not this page.*

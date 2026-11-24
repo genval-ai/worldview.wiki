@@ -2,15 +2,15 @@
 
 # Advanced Micro Devices
 
-- **target weight:** 4.36%
+- **target weight:** 4.37%
 - **direction:** Long
 - **role:** Alternate Vehicle
 
 ![Advanced Micro Devices](funds.holding-amd.svg)
 
-4.36% long, down from 4.48% (-2.7%). The AI thesis step on an unchanged 0.88 alignment.
+4.37% long, up from 4.36% (+0.2%). The alignment eased AMD to 0.86 on [the BIS rule](snapshots.ev-bis-china-data-center-rule-nov16), offsetting renormalisation; flat.
 
-**-0.00 —** vs 1.1.7: 0.04 → 0.04
+**+0.00 —** vs 1.1.8: 0.04 → 0.04
 
 ## Theses funding this position
 
@@ -25,4 +25,4 @@ Every thesis whose alignment contributed weight here; edge weight is the thesis 
 
 ---
 
-*Generated from worldview.genval.ai/funds@1.1.8/holding-amd. Edit the package, not this page.*
+*Generated from worldview.genval.ai/funds@1.1.9/holding-amd. Edit the package, not this page.*

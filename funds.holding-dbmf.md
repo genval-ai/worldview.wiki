@@ -2,15 +2,15 @@
 
 # iMGP DBi Managed Futures Strategy ETF
 
-- **target weight:** 3.04%
+- **target weight:** 3.38%
 - **direction:** Long
 - **role:** Alternate Vehicle
 
 ![iMGP DBi Managed Futures Strategy ETF](funds.holding-dbmf.svg)
 
-3.04% long, up from 3.02% (0.7%). Up slightly as [Hawkish Warsh regime and higher-for-longer](snapshots.hawkish-warsh-regime) firmed to 0.92 on an unchanged 0.58 alignment.
+3.38% long, up from 3.04% (+11.2%). [Hawkish Warsh regime and higher-for-longer](snapshots.hawkish-warsh-regime) firmed 0.92 to 0.94, the one thesis to firm, with DBMF held at 0.58; it gains on renormalisation.
 
-**+0.00 —** vs 1.1.7: 0.03 → 0.03
+**+0.00 —** vs 1.1.8: 0.03 → 0.03
 
 ## Theses funding this position
 
@@ -25,4 +25,4 @@ Every thesis whose alignment contributed weight here; edge weight is the thesis 
 
 ---
 
-*Generated from worldview.genval.ai/funds@1.1.8/holding-dbmf. Edit the package, not this page.*
+*Generated from worldview.genval.ai/funds@1.1.9/holding-dbmf. Edit the package, not this page.*

@@ -2,15 +2,15 @@
 
 # iShares 20+ Year Treasury Bond ETF
 
-- **target weight:** -5.05%
+- **target weight:** -5.52%
 - **direction:** Short
 - **role:** Inverse Expression
 
 ![iShares 20+ Year Treasury Bond ETF](funds.holding-tlt.svg)
 
-5.05% short, down from 5.21% (-3.1%). The short shrinks: [Stagflation risk and Fed independence stress](snapshots.stagflation-risk) eased to 0.86 and the alignment eased the short in both baskets after [TLT rose 3.3%](snapshots.ev-uvix-tlt-ief-oct29) as the long end retraced. Driver-union dedup: `inflation-debasement` is shared, counted once at [Stagflation risk and Fed independence stress](snapshots.stagflation-risk); `rate-path` is shared, counted once at [Hawkish Warsh regime and higher-for-longer](snapshots.hawkish-warsh-regime); `monetary-credibility` is shared, counted once at [Hawkish Warsh regime and higher-for-longer](snapshots.hawkish-warsh-regime), while its other channels add.
+5.52% short, up from 5.05% (+9.3%). The short grows: [Hawkish Warsh regime and higher-for-longer](snapshots.hawkish-warsh-regime) firmed 0.92 to 0.94 on [minutes expecting further hikes](snapshots.ev-fomc-minutes-oct-further-hikes-nov18) and a certain December hike, while both baskets held TLT's strength. Driver-union dedup: `inflation-debasement` is shared, counted once at [Stagflation risk and Fed independence stress](snapshots.stagflation-risk); `rate-path` is shared, counted once at [Hawkish Warsh regime and higher-for-longer](snapshots.hawkish-warsh-regime); `monetary-credibility` is shared, counted once at [Hawkish Warsh regime and higher-for-longer](snapshots.hawkish-warsh-regime), while its other channels add.
 
-**+0.00 —** vs 1.1.7: -0.05 → -0.05
+**-0.00 —** vs 1.1.8: -0.05 → -0.06
 
 ## Theses funding this position
 
@@ -26,4 +26,4 @@ Every thesis whose alignment contributed weight here; edge weight is the thesis 
 
 ---
 
-*Generated from worldview.genval.ai/funds@1.1.8/holding-tlt. Edit the package, not this page.*
+*Generated from worldview.genval.ai/funds@1.1.9/holding-tlt. Edit the package, not this page.*

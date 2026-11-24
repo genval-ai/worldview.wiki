@@ -2,15 +2,15 @@
 
 # Chevron
 
-- **target weight:** 4.36%
+- **target weight:** 4.32%
 - **direction:** Long
 - **role:** Alternate Vehicle
 
 ![Chevron](funds.holding-cvx.svg)
 
-4.36% long, up from 4.18% (4.3%). The energy thesis step plus an alignment lift to 0.84 as the strongest producer for a second window.
+4.32% long, down from 4.36% (-0.9%). The energy thesis eased to 0.83 with CVX held at 0.84; nearly flat after renormalisation.
 
-**+0.00 —** vs 1.1.7: 0.04 → 0.04
+**-0.00 —** vs 1.1.8: 0.04 → 0.04
 
 ## Theses funding this position
 
@@ -25,4 +25,4 @@ Every thesis whose alignment contributed weight here; edge weight is the thesis 
 
 ---
 
-*Generated from worldview.genval.ai/funds@1.1.8/holding-cvx. Edit the package, not this page.*
+*Generated from worldview.genval.ai/funds@1.1.9/holding-cvx. Edit the package, not this page.*

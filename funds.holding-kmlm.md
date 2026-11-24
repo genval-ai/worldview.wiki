@@ -2,15 +2,15 @@
 
 # KFA Mount Lucas Managed Futures ETF
 
-- **target weight:** 2.73%
+- **target weight:** 3.03%
 - **direction:** Long
 - **role:** Alternate Vehicle
 
 ![KFA Mount Lucas Managed Futures ETF](funds.holding-kmlm.svg)
 
-2.73% long, up from 2.71% (0.7%). Up slightly as [Hawkish Warsh regime and higher-for-longer](snapshots.hawkish-warsh-regime) firmed on an unchanged 0.52 alignment.
+3.03% long, up from 2.73% (+11.0%). [Hawkish Warsh regime and higher-for-longer](snapshots.hawkish-warsh-regime) firmed to 0.94 with KMLM held at 0.52; it gains on renormalisation.
 
-**+0.00 —** vs 1.1.7: 0.03 → 0.03
+**+0.00 —** vs 1.1.8: 0.03 → 0.03
 
 ## Theses funding this position
 
@@ -25,4 +25,4 @@ Every thesis whose alignment contributed weight here; edge weight is the thesis 
 
 ---
 
-*Generated from worldview.genval.ai/funds@1.1.8/holding-kmlm. Edit the package, not this page.*
+*Generated from worldview.genval.ai/funds@1.1.9/holding-kmlm. Edit the package, not this page.*
