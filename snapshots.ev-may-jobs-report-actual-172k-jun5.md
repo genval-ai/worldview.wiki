@@ -17,4 +17,4 @@
 
 ---
 
-*Generated from worldview.genval.ai/snapshots@4.1.0/ev-may-jobs-report-actual-172k-jun5. Edit the package, not this page.*
+*Generated from worldview.genval.ai/snapshots@4.2.0/ev-may-jobs-report-actual-172k-jun5. Edit the package, not this page.*

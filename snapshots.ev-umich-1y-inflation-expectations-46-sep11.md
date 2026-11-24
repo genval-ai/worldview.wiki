@@ -17,4 +17,4 @@
 
 ---
 
-*Generated from worldview.genval.ai/snapshots@4.1.0/ev-umich-1y-inflation-expectations-46-sep11. Edit the package, not this page.*
+*Generated from worldview.genval.ai/snapshots@4.2.0/ev-umich-1y-inflation-expectations-46-sep11. Edit the package, not this page.*

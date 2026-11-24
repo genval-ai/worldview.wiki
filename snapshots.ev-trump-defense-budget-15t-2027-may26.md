@@ -16,4 +16,4 @@
 
 ---
 
-*Generated from worldview.genval.ai/snapshots@4.1.0/ev-trump-defense-budget-15t-2027-may26. Edit the package, not this page.*
+*Generated from worldview.genval.ai/snapshots@4.2.0/ev-trump-defense-budget-15t-2027-may26. Edit the package, not this page.*

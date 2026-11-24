@@ -17,4 +17,4 @@
 
 ---
 
-*Generated from worldview.genval.ai/snapshots@4.1.0/ev-trump-xi-truce-extended-jan10-sep24. Edit the package, not this page.*
+*Generated from worldview.genval.ai/snapshots@4.2.0/ev-trump-xi-truce-extended-jan10-sep24. Edit the package, not this page.*

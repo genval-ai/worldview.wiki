@@ -17,4 +17,4 @@
 
 ---
 
-*Generated from worldview.genval.ai/snapshots@4.1.0/ev-bar-coin-demand-474-tonnes-q1. Edit the package, not this page.*
+*Generated from worldview.genval.ai/snapshots@4.2.0/ev-bar-coin-demand-474-tonnes-q1. Edit the package, not this page.*

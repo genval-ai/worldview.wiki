@@ -16,4 +16,4 @@
 
 ---
 
-*Generated from worldview.genval.ai/snapshots@4.1.0/ev-white-house-rejects-iran-proposal-may18. Edit the package, not this page.*
+*Generated from worldview.genval.ai/snapshots@4.2.0/ev-white-house-rejects-iran-proposal-may18. Edit the package, not this page.*
