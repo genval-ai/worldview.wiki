@@ -8,4 +8,4 @@ An aggregator of multiple analysts' or institutions' views (Bloomberg consensus,
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/ConsensusAggregator. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/ConsensusAggregator. Edit the package, not this page.*

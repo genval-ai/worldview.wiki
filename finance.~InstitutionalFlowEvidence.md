@@ -9,4 +9,4 @@ Large positioning data - central bank gold buying, ETF flows, hedge fund concent
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/InstitutionalFlowEvidence. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/InstitutionalFlowEvidence. Edit the package, not this page.*

@@ -8,4 +8,4 @@ Percent of an index's reporting companies that beat consensus EPS. Decimal fract
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/earnings-beat-rate. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/earnings-beat-rate. Edit the package, not this page.*

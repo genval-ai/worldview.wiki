@@ -8,4 +8,4 @@ London PM gold spot fix, US dollars per troy ounce.
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/ind-gold-spot. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/ind-gold-spot. Edit the package, not this page.*

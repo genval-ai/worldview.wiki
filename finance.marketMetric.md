@@ -9,4 +9,4 @@ Categorical type of market reading. References a MarketMetric named instance. Re
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/marketMetric. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/marketMetric. Edit the package, not this page.*

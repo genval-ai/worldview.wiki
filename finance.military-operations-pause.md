@@ -8,4 +8,4 @@ A pause or suspension of an ongoing military operation, typically announced in c
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/military-operations-pause. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/military-operations-pause. Edit the package, not this page.*

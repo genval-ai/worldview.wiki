@@ -8,4 +8,4 @@ Percent change in extended/after-hours trading relative to the regular- session 
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/after-hours-percent-move. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/after-hours-percent-move. Edit the package, not this page.*

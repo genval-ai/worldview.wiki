@@ -8,4 +8,4 @@ Strait of Hormuz reopens to commercial shipping after a closure event. Pair with
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/evt-strait-of-hormuz-reopened. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/evt-strait-of-hormuz-reopened. Edit the package, not this page.*

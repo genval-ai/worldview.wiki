@@ -8,4 +8,4 @@ Official market close, in the security's quote currency. Use this for end-of-ses
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/close-price. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/close-price. Edit the package, not this page.*

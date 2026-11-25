@@ -8,4 +8,4 @@ Scheduled FOMC policy statement is published. Used by sequenced- conditions that
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/evt-fomc-statement-released. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/evt-fomc-statement-released. Edit the package, not this page.*

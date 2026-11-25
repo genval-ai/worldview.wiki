@@ -8,4 +8,4 @@ Implied or realized volatility level (e.g. VIX, MOVE). Decimal points rather tha
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/volatility-level. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/volatility-level. Edit the package, not this page.*

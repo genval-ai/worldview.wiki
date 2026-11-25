@@ -9,4 +9,4 @@ Number of abstentions or absences.
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/abstainCount. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/abstainCount. Edit the package, not this page.*

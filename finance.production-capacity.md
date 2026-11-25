@@ -8,4 +8,4 @@ Stated production capacity (e.g. units per year, megawatts, tonnes). Use prose f
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/production-capacity. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/production-capacity. Edit the package, not this page.*

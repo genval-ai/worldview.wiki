@@ -8,4 +8,4 @@ Fourth calendar quarter of 2025.
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/q4-2025. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/q4-2025. Edit the package, not this page.*

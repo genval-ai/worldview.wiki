@@ -8,4 +8,4 @@ Generic CEO role for OfficialStatementEvidence about company executives.
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/ceo. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/ceo. Edit the package, not this page.*

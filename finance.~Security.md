@@ -8,4 +8,4 @@ A tradable financial instrument - common stock, ETF, index, futures contract, cu
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/Security. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/Security. Edit the package, not this page.*

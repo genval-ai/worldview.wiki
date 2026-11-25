@@ -8,4 +8,4 @@ A standardized reporting period. v1 covers calendar-aligned quarters and full ye
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/FiscalPeriod. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/FiscalPeriod. Edit the package, not this page.*

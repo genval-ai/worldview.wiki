@@ -8,4 +8,4 @@ A new Fed Chair delivers a public statement that markets read as continuity-sign
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/evt-fed-chair-continuity-signal. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/evt-fed-chair-continuity-signal. Edit the package, not this page.*

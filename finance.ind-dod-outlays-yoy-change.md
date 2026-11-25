@@ -8,4 +8,4 @@ Year-over-year percent change in DoD outlays. Quarterly readings from Treasury S
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/ind-dod-outlays-yoy-change. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/ind-dod-outlays-yoy-change. Edit the package, not this page.*

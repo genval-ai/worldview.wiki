@@ -8,4 +8,4 @@ Highest trade price during the regular session.
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/intraday-high. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/intraday-high. Edit the package, not this page.*

@@ -8,4 +8,4 @@ Net income / revenue. Decimal fraction. For index aggregates, the blended margin
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/net-profit-margin. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/net-profit-margin. Edit the package, not this page.*

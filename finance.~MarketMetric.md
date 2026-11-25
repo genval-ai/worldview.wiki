@@ -8,4 +8,4 @@ Categorical type for a MarketDataEvidence reading. Open enumeration - add new in
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/MarketMetric. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/MarketMetric. Edit the package, not this page.*

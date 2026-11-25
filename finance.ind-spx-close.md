@@ -8,4 +8,4 @@ S&P 500 index level at the closing print.
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/ind-spx-close. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/ind-spx-close. Edit the package, not this page.*

@@ -8,4 +8,4 @@ Revenue from a geographic segment (e.g. NVIDIA China revenue). Use prose \`evide
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/geographic-revenue. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/geographic-revenue. Edit the package, not this page.*

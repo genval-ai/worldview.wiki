@@ -8,4 +8,4 @@ Front-month NYMEX WTI crude futures contract close, US dollars per barrel.
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/ind-wti-close. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/ind-wti-close. Edit the package, not this page.*

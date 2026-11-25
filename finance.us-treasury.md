@@ -8,4 +8,4 @@ The US Treasury - issues treasuries, manages public debt, runs OFAC sanctions pr
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/us-treasury. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/us-treasury. Edit the package, not this page.*

@@ -9,4 +9,4 @@ The fiscal period the metric covers. References a FiscalPeriod instance (Q1, Q2,
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/reportingPeriod. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/reportingPeriod. Edit the package, not this page.*

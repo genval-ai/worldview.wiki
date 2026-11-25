@@ -8,4 +8,4 @@ GAAP net income for the period.
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/net-income. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/net-income. Edit the package, not this page.*

@@ -8,4 +8,4 @@ A monetary policy authority. Typically the named instance refers to the policy-s
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/CentralBank. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/CentralBank. Edit the package, not this page.*

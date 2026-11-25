@@ -8,4 +8,4 @@ A one-time charge taken in the period (writedown, impairment, restructuring expe
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/charge. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/charge. Edit the package, not this page.*

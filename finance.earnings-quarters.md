@@ -8,4 +8,4 @@ Quarterly earnings reporting cycles. "1 earnings-quarter" advances to the next r
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/earnings-quarters. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/earnings-quarters. Edit the package, not this page.*

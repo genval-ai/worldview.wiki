@@ -9,4 +9,4 @@ The Security the forecast is about. Optional - some forecasts are macro (e.g. Br
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/forecastTarget. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/forecastTarget. Edit the package, not this page.*

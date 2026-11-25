@@ -8,4 +8,4 @@ US federal government deficit, trailing 12-month sum, US dollars.
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/ind-us-fiscal-deficit-trailing-12m. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/ind-us-fiscal-deficit-trailing-12m. Edit the package, not this page.*

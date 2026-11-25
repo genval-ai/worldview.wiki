@@ -8,4 +8,4 @@ Curator-judged composite event - market-implied Fed credibility metrics improve,
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/evt-fed-credibility-restored. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/evt-fed-credibility-restored. Edit the package, not this page.*

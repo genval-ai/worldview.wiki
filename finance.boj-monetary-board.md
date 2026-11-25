@@ -8,4 +8,4 @@ Bank of Japan's policymaking board. Sets the policy rate and yield curve control
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/boj-monetary-board. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/boj-monetary-board. Edit the package, not this page.*

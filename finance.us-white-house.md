@@ -8,4 +8,4 @@ The Executive Office of the President as an institutional body. Cited as \`issui
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/us-white-house. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/us-white-house. Edit the package, not this page.*

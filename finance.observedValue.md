@@ -9,4 +9,4 @@ The numeric reading. Units are implied by the marketMetric (e.g. \`close-price\`
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/observedValue. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/observedValue. Edit the package, not this page.*

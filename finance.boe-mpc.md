@@ -8,4 +8,4 @@ Bank of England's Monetary Policy Committee. Sets Bank Rate and quantitative pol
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/boe-mpc. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/boe-mpc. Edit the package, not this page.*

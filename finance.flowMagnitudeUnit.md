@@ -9,4 +9,4 @@ Unit string for \`flowMagnitudeValue\` (tonnes, usd, units, etc.). String for v1
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/flowMagnitudeUnit. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/flowMagnitudeUnit. Edit the package, not this page.*

@@ -8,4 +8,4 @@ Sitting Chair whose term is ending and a successor has been nominated. Distinct 
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/fed-chair-outgoing. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/fed-chair-outgoing. Edit the package, not this page.*

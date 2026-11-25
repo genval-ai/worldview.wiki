@@ -9,4 +9,4 @@ The central bank or policy-setting committee whose action is being recorded. Ref
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/centralBank. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/centralBank. Edit the package, not this page.*

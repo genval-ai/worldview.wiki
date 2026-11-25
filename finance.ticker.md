@@ -9,4 +9,4 @@ Canonical exchange ticker (uppercase). The instance NAME is kebab-case lowercase
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/ticker. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/ticker. Edit the package, not this page.*

@@ -8,4 +8,4 @@ Total dollar demand for an asset class over a period (e.g. World Gold Council qu
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/aggregate-demand-dollars. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/aggregate-demand-dollars. Edit the package, not this page.*

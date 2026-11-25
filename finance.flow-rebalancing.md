@@ -8,4 +8,4 @@ Two-sided rebalancing (buying and selling) without a clear net direction, often 
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/flow-rebalancing. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/flow-rebalancing. Edit the package, not this page.*

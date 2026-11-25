@@ -8,4 +8,4 @@ FactSet's aggregation of sell-side estimates and earnings stats.
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/factset-aggregation. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/factset-aggregation. Edit the package, not this page.*

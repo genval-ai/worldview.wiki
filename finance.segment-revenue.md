@@ -8,4 +8,4 @@ Revenue from a single reporting segment (e.g. AMD Data Center). Use prose \`evid
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/segment-revenue. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/segment-revenue. Edit the package, not this page.*

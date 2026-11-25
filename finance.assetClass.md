@@ -9,4 +9,4 @@ Free-form classification of the instrument (equity, etf, index, futures, currenc
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/assetClass. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/assetClass. Edit the package, not this page.*

@@ -13,7 +13,7 @@
 - [After-Hours Percent Move](finance.after-hours-percent-move) — Percent change in extended/after-hours trading relative to the regular- session close. Decimal fraction.
 - [Aggregate Demand (Dollars)](finance.aggregate-demand-dollars) — Total dollar demand for an asset class over a period (e.g. World Gold Council quarterly demand value). Use unit notes in prose if non-USD.
 - [Analyst Evidence](finance.~AnalystEvidence) — A sell-side analyst rating, price target, or forecast. Distinct from AnalystEvidence-on-other-side: the forecast itself is the evidence; the eventual market…
-- [Analyst Institution](finance.analystInstitution) — The institution publishing the rating or forecast. References an AnalystInstitution named instance (not a free-form string). Aggregator consensuses (Bloomberg…
+- [Analyst Institution](finance.analystInstitution) — The institution publishing the rating or forecast, as a named instance (not a free-form string). A primary house's view is an AnalystInstitution, and an…
 - [Analyst Institution](finance.~AnalystInstitution) — A sell-side research provider, primary-source analyst house, or industry-research firm.
 - [Asset Class](finance.assetClass) — Free-form classification of the instrument (equity, etf, index, futures, currency-pair). v1 uses a string; v2 may upgrade to a typed AssetClass enumeration…
 - [Backlog](finance.backlog) — Reported backlog (committed but undelivered orders) as of period end. Currency in evidenceStatement.
@@ -156,4 +156,4 @@
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0. Edit the package, not this page.*

@@ -8,4 +8,4 @@ Q2 quarterly earnings announcement.
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/horizon-q2-print. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/horizon-q2-print. Edit the package, not this page.*

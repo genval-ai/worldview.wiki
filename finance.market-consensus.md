@@ -8,4 +8,4 @@ Generic placeholder for "the prevailing market view" when the source is not a sp
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/market-consensus. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/market-consensus. Edit the package, not this page.*

@@ -8,4 +8,4 @@ Constant-maturity 10-year US Treasury note yield. Closing value at market close.
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/ind-10y-treasury-yield. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/ind-10y-treasury-yield. Edit the package, not this page.*

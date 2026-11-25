@@ -8,4 +8,4 @@ Member of the US House of Representatives.
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/us-representative. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/us-representative. Edit the package, not this page.*

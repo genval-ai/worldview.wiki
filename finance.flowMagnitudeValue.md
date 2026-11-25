@@ -9,4 +9,4 @@ Numeric magnitude. Pairs with \`flowMagnitudeUnit\` for unit context. Replaces t
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/flowMagnitudeValue. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/flowMagnitudeValue. Edit the package, not this page.*

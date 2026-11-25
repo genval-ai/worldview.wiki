@@ -9,4 +9,4 @@ The forecast's primary numeric value. For range forecasts (base $5,000 / bull $7
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/forecastValue. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/forecastValue. Edit the package, not this page.*

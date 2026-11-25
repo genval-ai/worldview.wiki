@@ -8,4 +8,4 @@
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/horizon-3-month. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/horizon-3-month. Edit the package, not this page.*

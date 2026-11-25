@@ -8,4 +8,4 @@ Second calendar quarter of 2026 (April-June).
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/q2-2026. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/q2-2026. Edit the package, not this page.*

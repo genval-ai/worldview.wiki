@@ -8,4 +8,4 @@ Subclass of wv.Event for finance-domain event categories. Named instances below 
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/MarketEvent. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/MarketEvent. Edit the package, not this page.*

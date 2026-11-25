@@ -8,4 +8,4 @@ The US legislative body. Issues budget appropriations, tax laws, and binding dir
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/us-congress. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/us-congress. Edit the package, not this page.*

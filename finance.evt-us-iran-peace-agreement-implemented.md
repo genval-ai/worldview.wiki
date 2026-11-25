@@ -8,4 +8,4 @@ A formal, durable US-Iran peace agreement takes effect. Distinct from a ceasefir
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/evt-us-iran-peace-agreement-implemented. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/evt-us-iran-peace-agreement-implemented. Edit the package, not this page.*

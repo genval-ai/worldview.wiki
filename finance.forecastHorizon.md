@@ -9,4 +9,4 @@ The forecast's time horizon. References a ForecastHorizon named instance (12-mon
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/forecastHorizon. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/forecastHorizon. Edit the package, not this page.*

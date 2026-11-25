@@ -8,4 +8,4 @@ Sell-side research arm of Citigroup.
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/citi-research. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/citi-research. Edit the package, not this page.*

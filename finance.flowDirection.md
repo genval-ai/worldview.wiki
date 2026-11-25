@@ -9,4 +9,4 @@ Direction of the flow (buying / selling / forward-buying-intent / rebalancing). 
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/flowDirection. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/flowDirection. Edit the package, not this page.*

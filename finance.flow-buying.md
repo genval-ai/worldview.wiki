@@ -8,4 +8,4 @@ Net buying activity over the reporting period.
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/flow-buying. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/flow-buying. Edit the package, not this page.*

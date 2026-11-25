@@ -8,4 +8,4 @@ Categorical type for a CorporateEvidence reading. Open enumeration.
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/CorporateMetric. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/CorporateMetric. Edit the package, not this page.*

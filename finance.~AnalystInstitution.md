@@ -8,4 +8,4 @@ A sell-side research provider, primary-source analyst house, or industry-researc
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/AnalystInstitution. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/AnalystInstitution. Edit the package, not this page.*

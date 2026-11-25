@@ -8,4 +8,4 @@ Market-implied 5-year inflation expectation, computed from nominal vs TIPS yield
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/ind-5y-breakeven-inflation. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/ind-5y-breakeven-inflation. Edit the package, not this page.*

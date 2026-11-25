@@ -8,4 +8,4 @@ Average price across a fiscal or calendar quarter (e.g. LBMA quarterly PM gold f
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/quarterly-average-price. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/quarterly-average-price. Edit the package, not this page.*

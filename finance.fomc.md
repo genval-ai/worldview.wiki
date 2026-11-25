@@ -8,4 +8,4 @@ The US Federal Reserve System's monetary policymaking committee. Sets the federa
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/fomc. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/fomc. Edit the package, not this page.*

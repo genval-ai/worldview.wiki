@@ -8,4 +8,4 @@ Confirmed nominee for Fed Chair, pending Senate confirmation. Statements may car
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/fed-chair-nominee. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/fed-chair-nominee. Edit the package, not this page.*

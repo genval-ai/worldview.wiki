@@ -8,4 +8,4 @@ Structured vote breakdown. Replaces the "8-4" magic-string pattern - yea/nay/abs
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/VoteCount. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/VoteCount. Edit the package, not this page.*

@@ -8,4 +8,4 @@ Cumulative total return from a stated start date through the observation date. U
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/cumulative-return. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/cumulative-return. Edit the package, not this page.*

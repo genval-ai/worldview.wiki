@@ -8,4 +8,4 @@ Stock repurchase program - announced authorization or executed buyback. Use obse
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/buyback. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/buyback. Edit the package, not this page.*

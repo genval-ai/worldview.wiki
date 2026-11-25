@@ -8,4 +8,4 @@ Material OPEC+ supply increase or decrease that materially shifts the front-mont
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/evt-opec-supply-shock. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/evt-opec-supply-shock. Edit the package, not this page.*

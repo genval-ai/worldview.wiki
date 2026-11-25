@@ -8,4 +8,4 @@ Industry-research firm covering technology and adjacent sectors.
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/gartner-research. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/gartner-research. Edit the package, not this page.*

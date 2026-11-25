@@ -8,4 +8,4 @@ A senator's lifting of a procedural hold on a nomination or bill.
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/procedural-hold-lift. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/procedural-hold-lift. Edit the package, not this page.*

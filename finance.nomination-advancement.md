@@ -8,4 +8,4 @@ A Senate committee vote to advance a presidential nomination to the full Senate.
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/nomination-advancement. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/nomination-advancement. Edit the package, not this page.*

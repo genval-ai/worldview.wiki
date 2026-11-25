@@ -8,4 +8,4 @@ DOJ. Investigations, indictments, settlements, and enforcement actions.
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/us-department-of-justice. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/us-department-of-justice. Edit the package, not this page.*

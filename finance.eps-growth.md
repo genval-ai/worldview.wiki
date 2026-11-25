@@ -8,4 +8,4 @@ Aggregate (index) or single-company EPS growth, year-over-year. Decimal fraction
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/eps-growth. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/eps-growth. Edit the package, not this page.*

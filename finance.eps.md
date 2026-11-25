@@ -8,4 +8,4 @@ GAAP diluted earnings per share for the period.
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/eps. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/eps. Edit the package, not this page.*

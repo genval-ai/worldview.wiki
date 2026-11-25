@@ -8,4 +8,4 @@ SPDR Gold Shares ETF closing price, US dollars per share.
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/ind-gld-close. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/ind-gld-close. Edit the package, not this page.*

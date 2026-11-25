@@ -8,4 +8,4 @@ Stated forward intent to buy (e.g. survey result of central banks planning to in
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/flow-forward-buying-intent. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/flow-forward-buying-intent. Edit the package, not this page.*

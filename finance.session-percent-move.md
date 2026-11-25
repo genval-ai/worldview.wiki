@@ -8,4 +8,4 @@ Close-vs-prior-close percent change. The standard "today's move". Decimal fracti
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/session-percent-move. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/session-percent-move. Edit the package, not this page.*

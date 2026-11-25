@@ -8,4 +8,4 @@ BLS U-3 unemployment rate, monthly release.
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/ind-unemployment-rate. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/ind-unemployment-rate. Edit the package, not this page.*

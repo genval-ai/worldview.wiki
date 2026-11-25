@@ -8,4 +8,4 @@ The European Central Bank's policymaking body, composed of the six Executive Boa
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/ecb-governing-council. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/ecb-governing-council. Edit the package, not this page.*

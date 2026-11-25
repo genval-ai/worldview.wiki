@@ -8,4 +8,4 @@ The US announces or implements an extension of export controls on semiconductors
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/evt-us-china-export-controls-extended. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/evt-us-china-export-controls-extended. Edit the package, not this page.*

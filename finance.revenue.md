@@ -8,4 +8,4 @@ Total reported revenue for the period. Currency in evidenceStatement.
 
 ---
 
-*Generated from worldview.genval.ai/finance@3.0.0/revenue. Edit the package, not this page.*
+*Generated from worldview.genval.ai/finance@3.1.0/revenue. Edit the package, not this page.*
