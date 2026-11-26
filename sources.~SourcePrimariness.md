@@ -8,4 +8,4 @@ Closed enumeration of how far a source typically sits from the underlying fact. 
 
 ---
 
-*Generated from worldview.genval.ai/sources@1.9.0/SourcePrimariness. Edit the package, not this page.*
+*Generated from worldview.genval.ai/sources@1.10.0/SourcePrimariness. Edit the package, not this page.*

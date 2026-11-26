@@ -14,4 +14,4 @@
 
 ---
 
-*Generated from worldview.genval.ai/securities@2.4.0/xom. Edit the package, not this page.*
+*Generated from worldview.genval.ai/securities@2.5.0/xom. Edit the package, not this page.*

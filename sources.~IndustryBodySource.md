@@ -8,4 +8,4 @@ Trade associations and producer councils - World Gold Council, API, OPEC Secreta
 
 ---
 
-*Generated from worldview.genval.ai/sources@1.9.0/IndustryBodySource. Edit the package, not this page.*
+*Generated from worldview.genval.ai/sources@1.10.0/IndustryBodySource. Edit the package, not this page.*

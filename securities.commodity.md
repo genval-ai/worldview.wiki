@@ -10,4 +10,4 @@ Every tracked security classified under this asset class.
 
 ---
 
-*Generated from worldview.genval.ai/securities@2.4.0/commodity. Edit the package, not this page.*
+*Generated from worldview.genval.ai/securities@2.5.0/commodity. Edit the package, not this page.*

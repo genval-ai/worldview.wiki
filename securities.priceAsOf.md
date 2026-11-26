@@ -9,4 +9,4 @@ Date the referencePrice was observed.
 
 ---
 
-*Generated from worldview.genval.ai/securities@2.4.0/priceAsOf. Edit the package, not this page.*
+*Generated from worldview.genval.ai/securities@2.5.0/priceAsOf. Edit the package, not this page.*

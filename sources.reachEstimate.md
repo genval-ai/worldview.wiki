@@ -9,4 +9,4 @@ Distributional estimate of the publisher's monthly audience reach in direct user
 
 ---
 
-*Generated from worldview.genval.ai/sources@1.9.0/reachEstimate. Edit the package, not this page.*
+*Generated from worldview.genval.ai/sources@1.10.0/reachEstimate. Edit the package, not this page.*

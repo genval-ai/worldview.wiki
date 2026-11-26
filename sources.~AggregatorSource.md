@@ -8,4 +8,4 @@ Platforms that republish or summarize other sources without primary reporting - 
 
 ---
 
-*Generated from worldview.genval.ai/sources@1.9.0/AggregatorSource. Edit the package, not this page.*
+*Generated from worldview.genval.ai/sources@1.10.0/AggregatorSource. Edit the package, not this page.*

@@ -18,4 +18,4 @@
 
 ---
 
-*Generated from worldview.genval.ai/snapshots@4.2.0/ev-cvx-wed-close-18240-may27. Edit the package, not this page.*
+*Generated from worldview.genval.ai/snapshots@4.3.0/ev-cvx-wed-close-18240-may27. Edit the package, not this page.*

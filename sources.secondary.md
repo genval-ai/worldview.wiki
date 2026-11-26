@@ -8,4 +8,4 @@ The source typically reports on a primary source's release - a wire summarizing 
 
 ---
 
-*Generated from worldview.genval.ai/sources@1.9.0/secondary. Edit the package, not this page.*
+*Generated from worldview.genval.ai/sources@1.10.0/secondary. Edit the package, not this page.*

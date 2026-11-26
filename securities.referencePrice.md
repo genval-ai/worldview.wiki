@@ -9,4 +9,4 @@ Approximate reference price at the security record's authoring time. Live execut
 
 ---
 
-*Generated from worldview.genval.ai/securities@2.4.0/referencePrice. Edit the package, not this page.*
+*Generated from worldview.genval.ai/securities@2.5.0/referencePrice. Edit the package, not this page.*

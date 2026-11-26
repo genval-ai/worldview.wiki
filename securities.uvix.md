@@ -16,4 +16,4 @@
 
 ---
 
-*Generated from worldview.genval.ai/securities@2.4.0/uvix. Edit the package, not this page.*
+*Generated from worldview.genval.ai/securities@2.5.0/uvix. Edit the package, not this page.*

@@ -16,4 +16,4 @@
 
 ---
 
-*Generated from worldview.genval.ai/snapshots@4.2.0/ev-israel-hezbollah-clash-overnight-jun2. Edit the package, not this page.*
+*Generated from worldview.genval.ai/snapshots@4.3.0/ev-israel-hezbollah-clash-overnight-jun2. Edit the package, not this page.*

@@ -8,25 +8,25 @@
 </style>
 <g class="tier-chip"><rect x="0" y="0" width="400" height="400" rx="88" fill="hsl(32,60%,52%)"/>
 <circle cx="200" cy="200" r="150" fill="#0a0e1a" opacity="0.22"/>
-<text x="200" y="262" text-anchor="middle" font-size="150" font-weight="700" fill="#ffffff" font-family="var(--kan-font-mono)">0.83</text></g>
+<text x="200" y="262" text-anchor="middle" font-size="150" font-weight="700" fill="#ffffff" font-family="var(--kan-font-mono)">0.86</text></g>
 <g class="tier-icon"><rect x="0" y="0" width="400" height="400" rx="48" fill="hsl(32,60%,52%)"/>
 <circle cx="200" cy="165" r="120" fill="#0a0e1a" opacity="0.22"/>
-<text x="200" y="205" text-anchor="middle" font-size="150" font-weight="700" fill="#ffffff" font-family="var(--kan-font-mono)">0.83</text>
+<text x="200" y="205" text-anchor="middle" font-size="150" font-weight="700" fill="#ffffff" font-family="var(--kan-font-mono)">0.86</text>
 <text x="200" y="320" text-anchor="middle" font-size="40" font-weight="700" fill="#0a0e1a" font-family="var(--kan-font-mono)">μ CONFIDENCE</text></g>
 <g class="tier-card"><rect x="0" y="0" width="400" height="400" rx="14" fill="var(--kan-bg-card)" stroke="var(--kan-border)" stroke-width="2"/>
 <rect x="0" y="0" width="400" height="84" rx="14" fill="hsl(32,60%,52%)"/><rect x="0" y="64" width="400" height="20" fill="hsl(32,60%,52%)"/>
 <text x="36" y="34" font-size="12" fill="#0a0e1a" font-family="var(--kan-font-mono)" opacity="0.85">THESIS</text>
 <text x="36" y="64" font-size="21" font-weight="700" fill="#0a0e1a" font-family="var(--kan-font-display)">Persistent energy premium</text>
 <text x="36" y="150" font-size="11" fill="var(--kan-text-dim)" font-family="var(--kan-font-mono)">CONFIDENCE μ</text>
-<text x="36" y="212" font-size="46" font-weight="700" fill="var(--kan-text)">0.83</text></g>
+<text x="36" y="212" font-size="46" font-weight="700" fill="var(--kan-text)">0.86</text></g>
 <g class="tier-full"><rect x="0" y="0" width="400" height="400" rx="14" fill="var(--kan-bg-card)" stroke="var(--kan-border)" stroke-width="2"/>
 <rect x="0" y="0" width="400" height="90" rx="14" fill="hsl(32,60%,52%)"/>
 <text x="24" y="34" font-size="11" fill="#0a0e1a" font-family="var(--kan-font-mono)" opacity="0.85">THESIS&#160;·&#160;Energy</text>
 <text x="24" y="64" font-size="19" font-weight="700" fill="#0a0e1a" font-family="var(--kan-font-display)">Persistent energy premium</text>
 <text x="24" y="150" font-size="11" fill="var(--kan-text-dim)" font-family="var(--kan-font-mono)">CONFIDENCE μ</text>
-<text x="24" y="196" font-size="40" font-weight="700" fill="var(--kan-text)">0.83</text>
+<text x="24" y="196" font-size="40" font-weight="700" fill="var(--kan-text)">0.86</text>
 <rect x="24" y="220" width="352" height="6" rx="3" fill="var(--kan-border)"/>
-<svg x="24" y="220" width="352" height="6" viewBox="0 0 1 1" preserveAspectRatio="none"><rect height="1" fill="hsl(32,60%,52%)" width="0.83"/></svg>
+<svg x="24" y="220" width="352" height="6" viewBox="0 0 1 1" preserveAspectRatio="none"><rect height="1" fill="hsl(32,60%,52%)" width="0.86"/></svg>
 <text x="24" y="280" font-size="11" fill="var(--kan-text-dim)" font-family="var(--kan-font-mono)">STATUS</text>
 <text x="24" y="308" font-size="16" font-weight="600" fill="var(--kan-text)">Active</text></g>
 </svg>

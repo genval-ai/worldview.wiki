@@ -14,6 +14,7 @@ Every tracked security classified under this asset class.
 
 - [Advanced Micro Devices](securities.amd)
 - [Alphabet](securities.googl)
+- [Anthropic](securities.ant)
 - [Broadcom](securities.avgo)
 - [Chevron](securities.cvx)
 - [Cisco Systems](securities.csco)
@@ -31,4 +32,4 @@ Every tracked security classified under this asset class.
 
 ---
 
-*Generated from worldview.genval.ai/securities@2.4.0/equity. Edit the package, not this page.*
+*Generated from worldview.genval.ai/securities@2.5.0/equity. Edit the package, not this page.*

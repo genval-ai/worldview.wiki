@@ -8,4 +8,4 @@ Owned by an entity with material business interests in the subjects it reports o
 
 ---
 
-*Generated from worldview.genval.ai/sources@1.9.0/corporate-affiliated. Edit the package, not this page.*
+*Generated from worldview.genval.ai/sources@1.10.0/corporate-affiliated. Edit the package, not this page.*

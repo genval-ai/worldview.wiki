@@ -8,4 +8,4 @@ The source typically aggregates or rolls up multiple secondary sources - a marke
 
 ---
 
-*Generated from worldview.genval.ai/sources@1.9.0/tertiary. Edit the package, not this page.*
+*Generated from worldview.genval.ai/sources@1.10.0/tertiary. Edit the package, not this page.*

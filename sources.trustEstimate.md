@@ -9,4 +9,4 @@ Distributional estimate of how much the publisher's editorial process can be tru
 
 ---
 
-*Generated from worldview.genval.ai/sources@1.9.0/trustEstimate. Edit the package, not this page.*
+*Generated from worldview.genval.ai/sources@1.10.0/trustEstimate. Edit the package, not this page.*

@@ -8,4 +8,4 @@ Television or radio news with a transcript or video clip as the primary artifact
 
 ---
 
-*Generated from worldview.genval.ai/sources@1.9.0/BroadcastSource. Edit the package, not this page.*
+*Generated from worldview.genval.ai/sources@1.10.0/BroadcastSource. Edit the package, not this page.*

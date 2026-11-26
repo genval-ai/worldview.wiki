@@ -18,4 +18,4 @@
 
 ---
 
-*Generated from worldview.genval.ai/snapshots@4.2.0/ev-april-cpi-print-headline-38. Edit the package, not this page.*
+*Generated from worldview.genval.ai/snapshots@4.3.0/ev-april-cpi-print-headline-38. Edit the package, not this page.*

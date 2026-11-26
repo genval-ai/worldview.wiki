@@ -17,4 +17,4 @@
 
 ---
 
-*Generated from worldview.genval.ai/sources@1.9.0/breaking-defense. Edit the package, not this page.*
+*Generated from worldview.genval.ai/sources@1.10.0/breaking-defense. Edit the package, not this page.*

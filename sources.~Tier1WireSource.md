@@ -8,4 +8,4 @@ Reuters, Bloomberg, AP, AFP. Real-time newswires with primary access to official
 
 ---
 
-*Generated from worldview.genval.ai/sources@1.9.0/Tier1WireSource. Edit the package, not this page.*
+*Generated from worldview.genval.ai/sources@1.10.0/Tier1WireSource. Edit the package, not this page.*

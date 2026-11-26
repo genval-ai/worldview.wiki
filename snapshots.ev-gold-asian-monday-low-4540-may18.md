@@ -18,4 +18,4 @@
 
 ---
 
-*Generated from worldview.genval.ai/snapshots@4.2.0/ev-gold-asian-monday-low-4540-may18. Edit the package, not this page.*
+*Generated from worldview.genval.ai/snapshots@4.3.0/ev-gold-asian-monday-low-4540-may18. Edit the package, not this page.*

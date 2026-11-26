@@ -17,4 +17,4 @@
 
 ---
 
-*Generated from worldview.genval.ai/snapshots@4.2.0/ev-10y-yield-fri-455-jun5. Edit the package, not this page.*
+*Generated from worldview.genval.ai/snapshots@4.3.0/ev-10y-yield-fri-455-jun5. Edit the package, not this page.*

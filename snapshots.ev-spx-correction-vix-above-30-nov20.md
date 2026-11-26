@@ -18,4 +18,4 @@
 
 ---
 
-*Generated from worldview.genval.ai/snapshots@4.2.0/ev-spx-correction-vix-above-30-nov20. Edit the package, not this page.*
+*Generated from worldview.genval.ai/snapshots@4.3.0/ev-spx-correction-vix-above-30-nov20. Edit the package, not this page.*

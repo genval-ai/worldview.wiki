@@ -9,4 +9,4 @@ Sector classification of the security. Used for thesis-to-security matching and 
 
 ---
 
-*Generated from worldview.genval.ai/securities@2.4.0/typedSector. Edit the package, not this page.*
+*Generated from worldview.genval.ai/securities@2.5.0/typedSector. Edit the package, not this page.*

@@ -3,6 +3,7 @@
 - [2x Long VIX Futures ETF](securities.uvix)
 - [Advanced Micro Devices](securities.amd)
 - [Alphabet](securities.googl)
+- [Anthropic](securities.ant)
 - [Asset Class](securities.~AssetClass) — Closed taxonomy of broad instrument classifications. Industry term retained as-is. Drives strategy applicability filters and execution routing in downstream…
 - [Bond](securities.bond) — Fixed-income debt instrument.
 - [Broad Market](securities.broad-market) — Diversified market exposure (SPY, VTI, SPX). Equity beta without sector tilt.
@@ -62,4 +63,4 @@
 
 ---
 
-*Generated from worldview.genval.ai/securities@2.4.0. Edit the package, not this page.*
+*Generated from worldview.genval.ai/securities@2.5.0. Edit the package, not this page.*

@@ -9,4 +9,4 @@ Typed AssetClass reference. Closed-taxonomy alternative to fin.assetClass (which
 
 ---
 
-*Generated from worldview.genval.ai/securities@2.4.0/typedAssetClass. Edit the package, not this page.*
+*Generated from worldview.genval.ai/securities@2.5.0/typedAssetClass. Edit the package, not this page.*

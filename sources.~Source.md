@@ -9,4 +9,4 @@ Abstract base for a typed publisher of cited material. Never instantiated direct
 
 ---
 
-*Generated from worldview.genval.ai/sources@1.9.0/Source. Edit the package, not this page.*
+*Generated from worldview.genval.ai/sources@1.10.0/Source. Edit the package, not this page.*

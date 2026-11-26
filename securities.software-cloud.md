@@ -15,8 +15,9 @@ Every tracked security classified into this sector.
 ### ← Typed Sector
 
 - [Alphabet](securities.googl)
+- [Anthropic](securities.ant)
 - [Oracle](securities.orcl)
 
 ---
 
-*Generated from worldview.genval.ai/securities@2.4.0/software-cloud. Edit the package, not this page.*
+*Generated from worldview.genval.ai/securities@2.5.0/software-cloud. Edit the package, not this page.*

@@ -9,4 +9,4 @@ The structural relationship between the publisher and the entities it typically 
 
 ---
 
-*Generated from worldview.genval.ai/sources@1.9.0/sourceEditorialIndependence. Edit the package, not this page.*
+*Generated from worldview.genval.ai/sources@1.10.0/sourceEditorialIndependence. Edit the package, not this page.*

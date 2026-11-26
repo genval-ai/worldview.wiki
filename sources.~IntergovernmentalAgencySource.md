@@ -8,4 +8,4 @@ Reports and analyses from formally constituted intergovernmental bodies - IEA, I
 
 ---
 
-*Generated from worldview.genval.ai/sources@1.9.0/IntergovernmentalAgencySource. Edit the package, not this page.*
+*Generated from worldview.genval.ai/sources@1.10.0/IntergovernmentalAgencySource. Edit the package, not this page.*

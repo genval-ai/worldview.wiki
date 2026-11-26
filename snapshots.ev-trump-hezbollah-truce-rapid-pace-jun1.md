@@ -17,4 +17,4 @@
 
 ---
 
-*Generated from worldview.genval.ai/snapshots@4.2.0/ev-trump-hezbollah-truce-rapid-pace-jun1. Edit the package, not this page.*
+*Generated from worldview.genval.ai/snapshots@4.3.0/ev-trump-hezbollah-truce-rapid-pace-jun1. Edit the package, not this page.*

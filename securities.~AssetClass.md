@@ -8,4 +8,4 @@ Closed taxonomy of broad instrument classifications. Industry term retained as-i
 
 ---
 
-*Generated from worldview.genval.ai/securities@2.4.0/AssetClass. Edit the package, not this page.*
+*Generated from worldview.genval.ai/securities@2.5.0/AssetClass. Edit the package, not this page.*

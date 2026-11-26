@@ -23,4 +23,4 @@ Every tracked security classified into this sector.
 
 ---
 
-*Generated from worldview.genval.ai/securities@2.4.0/semiconductors. Edit the package, not this page.*
+*Generated from worldview.genval.ai/securities@2.5.0/semiconductors. Edit the package, not this page.*

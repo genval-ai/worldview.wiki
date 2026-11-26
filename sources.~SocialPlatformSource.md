@@ -8,4 +8,4 @@ Posts on social platforms - X, Truth Social, LinkedIn, Bluesky. Variable trust d
 
 ---
 
-*Generated from worldview.genval.ai/sources@1.9.0/SocialPlatformSource. Edit the package, not this page.*
+*Generated from worldview.genval.ai/sources@1.10.0/SocialPlatformSource. Edit the package, not this page.*

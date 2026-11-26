@@ -8,4 +8,4 @@ Peer-reviewed academic papers, working papers, and conference proceedings. High 
 
 ---
 
-*Generated from worldview.genval.ai/sources@1.9.0/AcademicSource. Edit the package, not this page.*
+*Generated from worldview.genval.ai/sources@1.10.0/AcademicSource. Edit the package, not this page.*

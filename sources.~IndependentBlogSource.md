@@ -8,4 +8,4 @@ Individual-author or small-team analytical publications - Substacks, newsletters
 
 ---
 
-*Generated from worldview.genval.ai/sources@1.9.0/IndependentBlogSource. Edit the package, not this page.*
+*Generated from worldview.genval.ai/sources@1.10.0/IndependentBlogSource. Edit the package, not this page.*

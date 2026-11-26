@@ -8,4 +8,4 @@ Owned, funded, or controlled by a government. Includes official press offices (w
 
 ---
 
-*Generated from worldview.genval.ai/sources@1.9.0/state-affiliated. Edit the package, not this page.*
+*Generated from worldview.genval.ai/sources@1.10.0/state-affiliated. Edit the package, not this page.*

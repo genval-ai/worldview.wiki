@@ -29,6 +29,7 @@
 - [International Energy Agency](sources.iea) — https://www.iea.org
 - [International Monetary Fund](sources.imf) — https://www.imf.org
 - [Investing.com](sources.investing-com) — https://www.investing.com
+- [Iran International](sources.iran-international) — https://www.iranintl.com
 - [Major Newspaper Source](sources.~MajorNewspaperSource) — Mainstream newspapers with national or international reach and documented editorial standards - WSJ, FT, NYT, Washington Post, The Economist. Distinct from…
 - [Market Data Vendor Source](sources.~MarketDataVendorSource) — A commercial market-data vendor redistributing consolidated exchange tape, reference data, and derived aggregates through a machine interface rather than…
 - [MarketWatch](sources.marketwatch) — https://www.marketwatch.com
@@ -50,6 +51,7 @@
 - [State-Affiliated](sources.state-affiliated) — Owned, funded, or controlled by a government. Includes official press offices (where the state IS the subject), state media (RT, PressTV, Xinhua), and…
 - [Tertiary](sources.tertiary) — The source typically aggregates or rolls up multiple secondary sources - a market summary citing several wires, a daily roundup, a "morning notes" post.…
 - [The Algemeiner](sources.algemeiner) — https://www.algemeiner.com
+- [The Conference Board](sources.conference-board) — https://www.conference-board.org
 - [The Economist](sources.the-economist) — https://www.economist.com
 - [The Motley Fool](sources.motley-fool) — https://www.fool.com
 - [The National](sources.the-national) — https://www.thenationalnews.com
@@ -67,4 +69,4 @@
 
 ---
 
-*Generated from worldview.genval.ai/sources@1.9.0. Edit the package, not this page.*
+*Generated from worldview.genval.ai/sources@1.10.0. Edit the package, not this page.*

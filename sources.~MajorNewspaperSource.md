@@ -8,4 +8,4 @@ Mainstream newspapers with national or international reach and documented editor
 
 ---
 
-*Generated from worldview.genval.ai/sources@1.9.0/MajorNewspaperSource. Edit the package, not this page.*
+*Generated from worldview.genval.ai/sources@1.10.0/MajorNewspaperSource. Edit the package, not this page.*

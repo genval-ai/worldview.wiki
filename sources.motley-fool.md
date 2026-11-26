@@ -17,4 +17,4 @@
 
 ---
 
-*Generated from worldview.genval.ai/sources@1.9.0/motley-fool. Edit the package, not this page.*
+*Generated from worldview.genval.ai/sources@1.10.0/motley-fool. Edit the package, not this page.*

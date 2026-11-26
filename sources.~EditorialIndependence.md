@@ -8,4 +8,4 @@ Closed enumeration of the structural relationship between a publisher and the en
 
 ---
 
-*Generated from worldview.genval.ai/sources@1.9.0/EditorialIndependence. Edit the package, not this page.*
+*Generated from worldview.genval.ai/sources@1.10.0/EditorialIndependence. Edit the package, not this page.*

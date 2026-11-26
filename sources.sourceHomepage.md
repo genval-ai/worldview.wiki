@@ -9,4 +9,4 @@ The publisher's canonical homepage URL. Used as the link target on source chips 
 
 ---
 
-*Generated from worldview.genval.ai/sources@1.9.0/sourceHomepage. Edit the package, not this page.*
+*Generated from worldview.genval.ai/sources@1.10.0/sourceHomepage. Edit the package, not this page.*

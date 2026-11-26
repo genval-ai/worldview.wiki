@@ -8,4 +8,4 @@ Industry or asset-category sector classification. Open-ended - downstream packag
 
 ---
 
-*Generated from worldview.genval.ai/securities@2.4.0/Sector. Edit the package, not this page.*
+*Generated from worldview.genval.ai/securities@2.5.0/Sector. Edit the package, not this page.*
