@@ -17,4 +17,4 @@
 
 ---
 
-*Generated from worldview.genval.ai/snapshots@4.3.0/ev-q1-2026-eps-growth-277pct. Edit the package, not this page.*
+*Generated from worldview.genval.ai/snapshots@4.4.0/ev-q1-2026-eps-growth-277pct. Edit the package, not this page.*

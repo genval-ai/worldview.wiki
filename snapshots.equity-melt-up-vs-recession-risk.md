@@ -14,9 +14,9 @@
 
 The headline signal — how confidence moved from the previous snapshot, and why.
 
-**-0.02 ▼** vs 4.2.0: 0.60 → 0.58
+**0.00 —** vs 4.3.0: 0.58 → 0.58
 
-Eased 0.60 to 0.58 with the band held at 0.12. The downside leg needs the VIX above 25 AND SPY below 700 for five trading days each. The VIX half reads as met: [a 26.36 settle on November 24 and 33.70 on the morning of November 25](snapshots.ev-spx-718278-intraday-rout-nov25), after the closes above 25 4.2.0 recorded from November 17. The price half is not: [the S&P 500 closed at 7,201](snapshots.ev-spx-720109-nvda-155-nov24) and [7,182.78](snapshots.ev-spx-718278-intraday-rout-nov25), and only the 3.2% intraday low of November 25 came near the level at which SPY trades under 700. The leg is partially satisfied, not fired. The mean eases slightly because the price half came within an intraday move of it; it holds most of its level because the market recovered within the session and the growth data stayed firm. The band holds because the next move still rests on the AI trade and a Fed meeting.
+Held at 0.58 with the band held at 0.12. [A two-session rebound to 7,344.73](snapshots.ev-spx-734473-two-session-rebound-nov30) puts the melt-up leg's price half on day one of five, but its VIX half is far from met, and the recession side had no new data. The tension is unresolved either way, so the mean and the wide band hold.
 
 ## The thesis
 
@@ -33,6 +33,7 @@ Update October 15: both legs were tested and neither fired. The melt-up leg came
 Update October 30: both legs moved away and the tension held. [The VIX rose to 19.99 on October 16 and closed between 16.68 and 19.45 through October 28, never below 15 or above 25](snapshots.ev-vix-range-oct16-oct29), and [the S&P 500 traded between 7,623.68 and 7,757.17, below its October 6 record](snapshots.ev-spx-774398-oct28). The recession side lost ground on [3.4% Q3 growth](snapshots.ev-q3-gdp-advance-34-oct29), [194,000 jobless claims](snapshots.ev-jobless-claims-194k-oct29) and [an upward Q2 revision](snapshots.ev-q2-gdp-third-estimate-revised-22pct-sep30), and [IWM rose 4.7% while QQQ fell 1.9%](snapshots.ev-spy-qqq-iwm-oct29) as [Alphabet had its worst day on record](snapshots.ev-alphabet-worst-day-oct29).
 Update November 24: the vol-expansion leg came within reach and receded. [The midterm result](snapshots.ev-midterms-democrats-both-chambers-nov4) removed one uncertainty; then [the VIX rose four days running to above 26 on November 17](snapshots.ev-vix-above-26-four-day-climb-nov17) and [closed above 30 on November 20, its first since March, as the S&P 500 and Dow fell into a correction and the Nasdaq erased its 2026 gain](snapshots.ev-spx-correction-vix-above-30-nov20) on the AI trade and half-point hike fears. [The S&P 500's November 20 close of 6,910.39 was about 11.6% below its record](snapshots.ev-spx-723717-best-day-nov23); on November 23 it rose 4.7% to 7,237.17, its best day since April 2025, as [Nvidia rose 31.5% on Huang's return](snapshots.ev-nvda-31pct-day-dec-hike-certain-nov23). [A 165,000 payroll month](snapshots.ev-oct-nfp-165k-nov6) keeps the recession side of the tension weak.
 Update November 26: the market held its closes while intraday swings widened. [The S&P 500 fell 0.50% to 7,201 on November 24 as the Dow rose to 50,019 on a rotation into value](snapshots.ev-spx-720109-nvda-155-nov24); on November 25 [it fell as much as 3.2% on an AI sell-off, a hot PCE report and new tariff proposals before closing down 0.25% at 7,182.78, with the VIX at 33.70 in the morning after a 26.36 settle on November 24](snapshots.ev-spx-718278-intraday-rout-nov25).
+Update December 1: the index rebounded through 7,300. [The S&P 500 rose 114.71 points to 7,297.49 in the shortened November 27 session and 47.24 to 7,344.73 on November 30](snapshots.ev-spx-734473-two-session-rebound-nov30), led by technology, as [the semiconductor index rose 2.7%](snapshots.ev-sox-27pct-nov30). It is the first close above the 7,300 of the melt-up leg, which also needs the VIX below 15 for five sessions, far from November's 26 to 34.
 
 ## Drivers
 
@@ -202,6 +203,8 @@ Typed, citation-backed observations across time, grouped by strength. Hover a po
 - Nov 6 · [The BLS reported on November 6 2026 that nonfarm payrolls rose 165,000 in October, against a prior 12-month average of 48,000, and the unemployment rate fell to 4.1% from 4.2%. August was revised up to +186,000 from +133,000 and September to +60,000 from +29,000, a combined 84,000 higher. Average hourly earnings rose 0.4% on the month to $38.00, up 3.1% on the year.](snapshots.ev-oct-nfp-165k-nov6)
 - Nov 23 · [The S&P 500 rose 326.78 points (4.7%) to 7,237.17 on November 23 2026, the Nasdaq Composite 6.5% to 24,089.56, the Dow 3% to 49,595.31 and the Russell 2000 3.4% to 2,669.66 - the best day for the S&P 500 and Nasdaq since April 2025 - after Nvidia reinstated Huang. The prior close, 6,910.39 on November 20, was about 11.6% below the 7,818.93 record of October 6. The S&P 500 is up 5.7% for the year.](snapshots.ev-spx-723717-best-day-nov23)
 - Nov 24 · [Nvidia shares rose 31.5% on November 23 2026, their biggest one-day gain in 23 years, restoring nearly $1 trillion of market value; the Nasdaq 100 rose more than 6%, and in Asia on November 24 Taiwan rose 9.1% from an eight-month low. Fed funds futures priced a December hike as certain, up from 89% on November 20, with about a 5% chance of half a point; the 10-year yielded 4.92% and the 2-year 4.668%, and the dollar was near a 20-month high against the euro.](snapshots.ev-nvda-31pct-day-dec-hike-certain-nov23)
+- Nov 30 · [The S&P 500 closed November 30 2026 at 7,344.73, up 47.24 points (0.6%), the Dow at 50,823.73 (+0.1%) and the Nasdaq Composite at 24,479.21 (+1.4%), leaving the S&P 500 up 7.3% for the year. Its prior close, the shortened November 27 session, was 7,297.49, 114.71 points above November 25's 7,182.78, so the index rose about 2.3% in two sessions. Read through AP's syndication.](snapshots.ev-spx-734473-two-session-rebound-nov30)
+- Dec 1 · [The Philadelphia SE Semiconductor index rose 2.7% on November 30 2026, as Wall Street's tech shares ended November on a solid note after a volatile month; S&P 500 futures were up 0.1% in Asian trading on December 1. Read through Reuters' syndication.](snapshots.ev-sox-27pct-nov30)
 
 **Moderate**
 
@@ -278,4 +281,4 @@ The machine-evaluable conditions that would falsify the thesis.
 
 ---
 
-*Generated from worldview.genval.ai/snapshots@4.3.0/equity-melt-up-vs-recession-risk. Edit the package, not this page.*
+*Generated from worldview.genval.ai/snapshots@4.4.0/equity-melt-up-vs-recession-risk. Edit the package, not this page.*

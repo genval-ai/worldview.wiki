@@ -18,4 +18,4 @@
 
 ---
 
-*Generated from worldview.genval.ai/snapshots@4.3.0/ev-xle-mon-close-5730-jun1. Edit the package, not this page.*
+*Generated from worldview.genval.ai/snapshots@4.4.0/ev-xle-mon-close-5730-jun1. Edit the package, not this page.*

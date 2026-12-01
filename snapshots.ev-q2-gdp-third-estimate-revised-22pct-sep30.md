@@ -17,4 +17,4 @@
 
 ---
 
-*Generated from worldview.genval.ai/snapshots@4.3.0/ev-q2-gdp-third-estimate-revised-22pct-sep30. Edit the package, not this page.*
+*Generated from worldview.genval.ai/snapshots@4.4.0/ev-q2-gdp-third-estimate-revised-22pct-sep30. Edit the package, not this page.*

@@ -17,4 +17,4 @@
 
 ---
 
-*Generated from worldview.genval.ai/snapshots@4.3.0/ev-umich-sentiment-record-low-48-may. Edit the package, not this page.*
+*Generated from worldview.genval.ai/snapshots@4.4.0/ev-umich-sentiment-record-low-48-may. Edit the package, not this page.*

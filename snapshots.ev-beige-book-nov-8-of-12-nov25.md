@@ -16,4 +16,4 @@
 
 ---
 
-*Generated from worldview.genval.ai/snapshots@4.3.0/ev-beige-book-nov-8-of-12-nov25. Edit the package, not this page.*
+*Generated from worldview.genval.ai/snapshots@4.4.0/ev-beige-book-nov-8-of-12-nov25. Edit the package, not this page.*

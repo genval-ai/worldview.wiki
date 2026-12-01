@@ -14,7 +14,7 @@
 
 The headline signal — how confidence moved from the previous snapshot, and why.
 
-**0.00 —** vs 4.2.0: 0.53 → 0.53
+**0.00 —** vs 4.3.0: 0.53 → 0.53
 
 3.0.0 (June 18): RETIRED. The named catalyst resolved - [Warsh ran his first FOMC and held](snapshots.ev-fomc-jun17-hold-warsh-debut) with [an explicitly hawkish dot plot](snapshots.ev-fomc-jun17-hawkish-dots-hike) and [a price-stability-first message](snapshots.ev-warsh-inflation-is-a-choice-jun17), ending the transition uncertainty this thesis tracked; the higher-for-longer rate-path channel continues in [Hawkish Warsh regime and higher-for-longer](snapshots.hawkish-warsh-regime). The thesis did not fail falsifiably (status wv.retired, not invalidated); confidence is frozen at its final 0.53. Prior window (2.2.4) stepped 0.51 to 0.53 on the first event that bears on the transition question ITSELF rather than on the backdrop: [Trump's on-the-record "a rate increase would be wrong"](snapshots.ev-trump-rate-increase-wrong-jun7) is direct presidential pressure on the new chair days before his debut FOMC - the Fed-independence-stress premise of the thesis materializing, not just data the chair will react to. The +0.02 is modest because the pressure is an input to the risk, not yet a Warsh RESPONSE - the dovish-tilt question stays unresolved until he acts. Width held at 0.09; the ~0.5 mean with the widest band in the worldview remains the honest statement that this is a genuine coin-flip until the June 16-17 FOMC, now five days out, with [a 4.2% CPI](snapshots.ev-may-cpi-print-42-jun10) and a fully-priced December hike on one side and the President on the other. Beta(15.8, 14.0) ~30 effective observations. The horizon is the shortest in the worldview: two or three meetings resolve the dovish-tilt question one way or the other.
 
@@ -116,4 +116,4 @@ The machine-evaluable conditions that would falsify the thesis.
 
 ---
 
-*Generated from worldview.genval.ai/snapshots@4.3.0/powell-warsh-transition-risk. Edit the package, not this page.*
+*Generated from worldview.genval.ai/snapshots@4.4.0/powell-warsh-transition-risk. Edit the package, not this page.*

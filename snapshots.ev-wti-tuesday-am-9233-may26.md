@@ -17,4 +17,4 @@
 
 ---
 
-*Generated from worldview.genval.ai/snapshots@4.3.0/ev-wti-tuesday-am-9233-may26. Edit the package, not this page.*
+*Generated from worldview.genval.ai/snapshots@4.4.0/ev-wti-tuesday-am-9233-may26. Edit the package, not this page.*

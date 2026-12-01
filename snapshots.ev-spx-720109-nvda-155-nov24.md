@@ -18,4 +18,4 @@
 
 ---
 
-*Generated from worldview.genval.ai/snapshots@4.3.0/ev-spx-720109-nvda-155-nov24. Edit the package, not this page.*
+*Generated from worldview.genval.ai/snapshots@4.4.0/ev-spx-720109-nvda-155-nov24. Edit the package, not this page.*

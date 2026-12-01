@@ -16,4 +16,4 @@
 
 ---
 
-*Generated from worldview.genval.ai/snapshots@4.3.0/ev-midterms-democrats-both-chambers-nov4. Edit the package, not this page.*
+*Generated from worldview.genval.ai/snapshots@4.4.0/ev-midterms-democrats-both-chambers-nov4. Edit the package, not this page.*

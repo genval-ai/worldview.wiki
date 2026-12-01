@@ -18,4 +18,4 @@
 
 ---
 
-*Generated from worldview.genval.ai/snapshots@4.3.0/ev-gdx-thu-close-8718-may28. Edit the package, not this page.*
+*Generated from worldview.genval.ai/snapshots@4.4.0/ev-gdx-thu-close-8718-may28. Edit the package, not this page.*
